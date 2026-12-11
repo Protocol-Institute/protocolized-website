@@ -12,6 +12,7 @@ import subprocess
 import sys
 import tempfile
 import time
+import urllib.parse
 import urllib.request
 from pathlib import Path
 
@@ -22,21 +23,23 @@ DRY_RUN = "--dry-run" in sys.argv
 
 
 def fetch_all_posts():
-    posts, offset = [], 0
+    # Substack's posts endpoint pages by cursor since ~2026-10-31; offset is a 400.
+    posts, cursor = [], None
     while True:
-        url = f"{BASE_URL}/api/v1/posts?limit=50&offset={offset}"
+        params = {"limit": 50}
+        if cursor:
+            params["cursor"] = cursor
+        url = f"{BASE_URL}/api/v1/posts?{urllib.parse.urlencode(params)}"
         req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
         with urllib.request.urlopen(req, timeout=20) as r:
-            batch = json.loads(r.read())
-        if not batch:
-            break
-        posts.extend(batch)
+            page = json.loads(r.read())
+        posts.extend(page["posts"])
         print(f"  fetched {len(posts)} posts...")
-        if len(batch) < 50:
-            break
-        offset += 50
+        next_cursor = page.get("nextCursor")
+        if not next_cursor or next_cursor == cursor:
+            return posts
+        cursor = next_cursor
         time.sleep(0.4)
-    return posts
 
 
 def run_sql(sql: str):
