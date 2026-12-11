@@ -13,7 +13,7 @@
     "id": "1pMT0S1aB6Vm5WEX0J4g7ljPMitC-1Mwr"
   },
   "deadline": {
-    "date": "2026-12-13",
+    "date": "2026-12-20",
     "label": "Editing-ready drafts due",
     "detail": "Every essay's next draft should pass the checklist, so that the next version of the manuscript has consistent formatting and no placeholder elements. Revision and editing start from that version."
   },
@@ -224,9 +224,9 @@
       },
       "readiness": {
         "score": 8,
-        "note": "Complete and well structured, with notes, references and a process note. Ready for a copy edit.",
-        "assessed": "2026-10-19",
-        "assessed_hash": "5974502b50c5766a",
+        "note": "Complete and well structured, with references, captioned figures, an AI note and a bio. Ready for a copy edit.",
+        "assessed": "2026-12-10",
+        "assessed_hash": "dc362a0fd9d62414",
         "stale": false
       }
     },
@@ -508,14 +508,14 @@
       "talk": "the-indelible-importance-of-illegibility",
       "source": {
         "kind": "gdrive",
-        "id": "1aX2aMUjyI-6yVVYZV-ksRuhAtDokgrII80vQJlx2N1Q",
-        "name": "The-Indelible-Importance-of-Illegibility w ai writing coda.docx"
+        "id": "19DkKnnUWjeTWWLGDi2LR_IWDOLBoepjF",
+        "name": "The-Indelible-Importance-of-Illegibility 02026-DEC-09.docx"
       },
       "readiness": {
         "score": 7,
-        "note": "The main essay is polished. Its appendices roughly double the length and include items still to verify; which of them stay is an editorial decision.",
-        "assessed": "2026-10-19",
-        "assessed_hash": "f8d0a2959ccadf88",
+        "note": "The main essay is polished, and now has an abstract and captioned, credited figures. The appendices still roughly double the length; which of them stay is an editorial decision. Figure 6 is under publisher's copyright and needs replacing.",
+        "assessed": "2026-12-10",
+        "assessed_hash": "8adf199df8250d15",
         "stale": false
       }
     },
@@ -659,9 +659,21 @@
   ],
   "versions": [
     {
+      "version": "0.5",
+      "date": "2026-12-10",
+      "file": "https://files.protocolized.io/wip/protocol-reader-vol-2/protocol-reader-vol-2-v0.5.pdf",
+      "pages": 292,
+      "added": [],
+      "updated": [
+        "de-dramatizing-the-digital",
+        "indelible-importance-of-illegibility"
+      ],
+      "message": "Revised drafts of The Indelible Importance of Illegibility and De-Dramatizing the Digital. The deadline for editing-ready drafts is now Sunday, December 20, 2026. The checklist now checks figure captions and mentions automatically."
+    },
+    {
       "version": "0.4",
       "date": "2026-10-29",
-      "file": "https://files.protocolized.io/wip/protocol-reader-vol-2/protocol-reader-vol-2-v0.4.pdf",
+      "file": null,
       "pages": 293,
       "added": [
         "the-nature-of-trust",

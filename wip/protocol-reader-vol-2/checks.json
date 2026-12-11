@@ -1,5 +1,5 @@
 {
-  "generated": "2026-10-29",
+  "generated": "2026-12-10",
   "entries": {
     "de-dramatizing-the-digital": {
       "results": {
@@ -20,8 +20,8 @@
           "detail": "158 words"
         },
         "bio": {
-          "status": "fail",
-          "detail": "No “About the author” section"
+          "status": "pass",
+          "detail": ""
         },
         "headings": {
           "status": "pass",
@@ -37,11 +37,11 @@
         },
         "length": {
           "status": "pass",
-          "detail": "3,899 words"
+          "detail": "3,927 words"
         },
         "references": {
           "status": "pass",
-          "detail": "14 entries"
+          "detail": "16 entries"
         },
         "ref-style": {
           "status": "manual",
@@ -49,19 +49,19 @@
         },
         "links": {
           "status": "pass",
-          "detail": "6 links"
+          "detail": "9 links"
         },
         "claims": {
           "status": "manual",
           "detail": "Checked by the editor when reading"
         },
         "figures": {
-          "status": "manual",
-          "detail": "Checked by the editor when reading"
+          "status": "fail",
+          "detail": "not mentioned in the text: figure 1, figure 2, figure 3"
         },
         "image-rights": {
-          "status": "fail",
-          "detail": "3 image(s), 0 open-license statement(s) found in the text"
+          "status": "pass",
+          "detail": "3 image(s), each with an open license stated"
         },
         "editable-source": {
           "status": "pass",
@@ -72,15 +72,15 @@
           "detail": ""
         },
         "ai-note": {
-          "status": "fail",
-          "detail": "Has a process note (“note on process”) but not in the standard “AI assistance” form"
+          "status": "pass",
+          "detail": ""
         }
       },
       "summary": {
-        "pass": 12,
-        "fail": 3,
+        "pass": 15,
+        "fail": 1,
         "warn": 0,
-        "manual": 3,
+        "manual": 2,
         "na": 0,
         "ready": false
       }
@@ -140,8 +140,8 @@
           "detail": "Checked by the editor when reading"
         },
         "figures": {
-          "status": "manual",
-          "detail": "Checked by the editor when reading"
+          "status": "na",
+          "detail": "No images"
         },
         "image-rights": {
           "status": "na",
@@ -164,8 +164,8 @@
         "pass": 9,
         "fail": 3,
         "warn": 0,
-        "manual": 3,
-        "na": 3,
+        "manual": 2,
+        "na": 4,
         "ready": false
       }
     },
@@ -216,16 +216,16 @@
           "detail": "Checked by the editor when reading"
         },
         "links": {
-          "status": "warn",
-          "detail": "3 of 4 verified; 1 couldn't be checked automatically (blocked or slow)"
+          "status": "pass",
+          "detail": "4 links"
         },
         "claims": {
           "status": "manual",
           "detail": "Checked by the editor when reading"
         },
         "figures": {
-          "status": "manual",
-          "detail": "Checked by the editor when reading"
+          "status": "fail",
+          "detail": "14 of 14 image(s) without a caption below starting “Figure N.” (image 1, 2, 3, 4, 5, 6…)"
         },
         "image-rights": {
           "status": "fail",
@@ -245,10 +245,10 @@
         }
       },
       "summary": {
-        "pass": 8,
-        "fail": 6,
-        "warn": 1,
-        "manual": 3,
+        "pass": 9,
+        "fail": 7,
+        "warn": 0,
+        "manual": 2,
         "na": 0,
         "ready": false
       }
@@ -308,8 +308,8 @@
           "detail": "Checked by the editor when reading"
         },
         "figures": {
-          "status": "manual",
-          "detail": "Checked by the editor when reading"
+          "status": "na",
+          "detail": "No images"
         },
         "image-rights": {
           "status": "na",
@@ -332,8 +332,8 @@
         "pass": 5,
         "fail": 5,
         "warn": 0,
-        "manual": 5,
-        "na": 3,
+        "manual": 4,
+        "na": 4,
         "ready": false
       }
     },
@@ -392,8 +392,8 @@
           "detail": "Checked by the editor when reading"
         },
         "figures": {
-          "status": "manual",
-          "detail": "Checked by the editor when reading"
+          "status": "na",
+          "detail": "No images"
         },
         "image-rights": {
           "status": "na",
@@ -416,8 +416,8 @@
         "pass": 8,
         "fail": 4,
         "warn": 2,
-        "manual": 3,
-        "na": 1,
+        "manual": 2,
+        "na": 2,
         "ready": false
       }
     },
@@ -476,8 +476,8 @@
           "detail": "Checked by the editor when reading"
         },
         "figures": {
-          "status": "manual",
-          "detail": "Checked by the editor when reading"
+          "status": "fail",
+          "detail": "15 of 15 image(s) without a caption below starting “Figure N.” (image 1, 2, 3, 4, 5, 6…)"
         },
         "image-rights": {
           "status": "fail",
@@ -498,9 +498,9 @@
       },
       "summary": {
         "pass": 9,
-        "fail": 4,
+        "fail": 5,
         "warn": 1,
-        "manual": 3,
+        "manual": 2,
         "na": 1,
         "ready": false
       }
@@ -560,8 +560,8 @@
           "detail": "Checked by the editor when reading"
         },
         "figures": {
-          "status": "manual",
-          "detail": "Checked by the editor when reading"
+          "status": "na",
+          "detail": "No images"
         },
         "image-rights": {
           "status": "na",
@@ -584,8 +584,8 @@
         "pass": 10,
         "fail": 2,
         "warn": 0,
-        "manual": 3,
-        "na": 3,
+        "manual": 2,
+        "na": 4,
         "ready": false
       }
     },
@@ -644,8 +644,8 @@
           "detail": "Checked by the editor when reading"
         },
         "figures": {
-          "status": "manual",
-          "detail": "Checked by the editor when reading"
+          "status": "na",
+          "detail": "No images"
         },
         "image-rights": {
           "status": "na",
@@ -668,8 +668,8 @@
         "pass": 7,
         "fail": 6,
         "warn": 0,
-        "manual": 3,
-        "na": 2,
+        "manual": 2,
+        "na": 3,
         "ready": false
       }
     },
@@ -721,15 +721,15 @@
         },
         "links": {
           "status": "warn",
-          "detail": "8 of 13 verified; 5 couldn't be checked automatically (blocked or slow)"
+          "detail": "10 of 13 verified; 3 couldn't be checked automatically (blocked or slow)"
         },
         "claims": {
           "status": "manual",
           "detail": "Checked by the editor when reading"
         },
         "figures": {
-          "status": "manual",
-          "detail": "Checked by the editor when reading"
+          "status": "na",
+          "detail": "No images"
         },
         "image-rights": {
           "status": "na",
@@ -752,8 +752,8 @@
         "pass": 8,
         "fail": 2,
         "warn": 3,
-        "manual": 3,
-        "na": 2,
+        "manual": 2,
+        "na": 3,
         "ready": false
       }
     },
@@ -812,8 +812,8 @@
           "detail": "Checked by the editor when reading"
         },
         "figures": {
-          "status": "manual",
-          "detail": "Checked by the editor when reading"
+          "status": "pass",
+          "detail": "1 figure(s), captioned and mentioned"
         },
         "image-rights": {
           "status": "fail",
@@ -833,10 +833,10 @@
         }
       },
       "summary": {
-        "pass": 7,
+        "pass": 8,
         "fail": 7,
         "warn": 1,
-        "manual": 3,
+        "manual": 2,
         "na": 0,
         "ready": false
       }
@@ -868,8 +868,8 @@
           "detail": "21 sections"
         },
         "no-placeholders": {
-          "status": "pass",
-          "detail": ""
+          "status": "fail",
+          "detail": "emoji used as flags: ⚠ ⛔ ⭐ ✅"
         },
         "no-status-labels": {
           "status": "pass",
@@ -896,8 +896,8 @@
           "detail": "Checked by the editor when reading"
         },
         "figures": {
-          "status": "manual",
-          "detail": "Checked by the editor when reading"
+          "status": "na",
+          "detail": "No images"
         },
         "image-rights": {
           "status": "na",
@@ -917,11 +917,11 @@
         }
       },
       "summary": {
-        "pass": 8,
-        "fail": 3,
+        "pass": 7,
+        "fail": 4,
         "warn": 2,
-        "manual": 3,
-        "na": 2,
+        "manual": 2,
+        "na": 3,
         "ready": false
       }
     },
@@ -952,8 +952,8 @@
           "detail": "1 empty heading(s)"
         },
         "no-placeholders": {
-          "status": "pass",
-          "detail": ""
+          "status": "fail",
+          "detail": "emoji used as flags: ⚠ ✅ ⛔"
         },
         "no-status-labels": {
           "status": "pass",
@@ -980,8 +980,8 @@
           "detail": "Checked by the editor when reading"
         },
         "figures": {
-          "status": "manual",
-          "detail": "Checked by the editor when reading"
+          "status": "na",
+          "detail": "No images"
         },
         "image-rights": {
           "status": "na",
@@ -1001,11 +1001,11 @@
         }
       },
       "summary": {
-        "pass": 7,
-        "fail": 4,
+        "pass": 6,
+        "fail": 5,
         "warn": 2,
-        "manual": 3,
-        "na": 2,
+        "manual": 2,
+        "na": 3,
         "ready": false
       }
     },
@@ -1064,8 +1064,8 @@
           "detail": "Checked by the editor when reading"
         },
         "figures": {
-          "status": "manual",
-          "detail": "Checked by the editor when reading"
+          "status": "na",
+          "detail": "No images"
         },
         "image-rights": {
           "status": "na",
@@ -1088,8 +1088,8 @@
         "pass": 9,
         "fail": 3,
         "warn": 1,
-        "manual": 3,
-        "na": 2,
+        "manual": 2,
+        "na": 3,
         "ready": false
       }
     },
@@ -1108,32 +1108,32 @@
           "detail": ""
         },
         "abstract": {
-          "status": "fail",
-          "detail": "No abstract"
+          "status": "pass",
+          "detail": "183 words"
         },
         "bio": {
-          "status": "fail",
-          "detail": "No “About the author” section"
+          "status": "pass",
+          "detail": ""
         },
         "headings": {
-          "status": "fail",
-          "detail": "3 Heading 1s (only the title should be Heading 1)"
+          "status": "pass",
+          "detail": "15 sections"
         },
         "no-placeholders": {
-          "status": "fail",
-          "detail": "3 found, e.g. (*to verify; (to verify; *to verify*"
+          "status": "pass",
+          "detail": ""
         },
         "no-status-labels": {
           "status": "pass",
           "detail": ""
         },
         "length": {
-          "status": "warn",
-          "detail": "7,621 words (guideline 2,500–7,500)"
+          "status": "pass",
+          "detail": "6,920 words"
         },
         "references": {
-          "status": "fail",
-          "detail": "No References section"
+          "status": "pass",
+          "detail": "26 entries"
         },
         "ref-style": {
           "status": "manual",
@@ -1141,19 +1141,19 @@
         },
         "links": {
           "status": "warn",
-          "detail": "16 of 19 verified; 3 couldn't be checked automatically (blocked or slow)"
+          "detail": "18 of 20 verified; 2 couldn't be checked automatically (blocked or slow)"
         },
         "claims": {
           "status": "manual",
           "detail": "Checked by the editor when reading"
         },
         "figures": {
-          "status": "manual",
-          "detail": "Checked by the editor when reading"
+          "status": "warn",
+          "detail": "7 image(s) under 300 dpi at the size placed, e.g. image 1 at 224 dpi (supply a larger file, or size it smaller)"
         },
         "image-rights": {
-          "status": "fail",
-          "detail": "7 image(s), 0 open-license statement(s) found in the text"
+          "status": "pass",
+          "detail": "7 image(s), each with an open license stated"
         },
         "editable-source": {
           "status": "pass",
@@ -1164,17 +1164,17 @@
           "detail": ""
         },
         "ai-note": {
-          "status": "fail",
-          "detail": "Has a process note (“Writing Coda”) but not in the standard “AI assistance” form"
+          "status": "pass",
+          "detail": ""
         }
       },
       "summary": {
-        "pass": 6,
-        "fail": 7,
+        "pass": 14,
+        "fail": 0,
         "warn": 2,
-        "manual": 3,
+        "manual": 2,
         "na": 0,
-        "ready": false
+        "ready": true
       }
     },
     "continuity-infrastructure": {
@@ -1232,8 +1232,8 @@
           "detail": "Checked by the editor when reading"
         },
         "figures": {
-          "status": "manual",
-          "detail": "Checked by the editor when reading"
+          "status": "na",
+          "detail": "No images"
         },
         "image-rights": {
           "status": "na",
@@ -1256,8 +1256,8 @@
         "pass": 6,
         "fail": 7,
         "warn": 1,
-        "manual": 3,
-        "na": 1,
+        "manual": 2,
+        "na": 2,
         "ready": false
       }
     },
@@ -1316,8 +1316,8 @@
           "detail": "Checked by the editor when reading"
         },
         "figures": {
-          "status": "manual",
-          "detail": "Checked by the editor when reading"
+          "status": "na",
+          "detail": "No images"
         },
         "image-rights": {
           "status": "na",
@@ -1340,8 +1340,8 @@
         "pass": 6,
         "fail": 5,
         "warn": 1,
-        "manual": 5,
-        "na": 1,
+        "manual": 4,
+        "na": 2,
         "ready": false
       }
     },
@@ -1400,8 +1400,8 @@
           "detail": "Checked by the editor when reading"
         },
         "figures": {
-          "status": "manual",
-          "detail": "Checked by the editor when reading"
+          "status": "na",
+          "detail": "No images"
         },
         "image-rights": {
           "status": "na",
@@ -1424,8 +1424,8 @@
         "pass": 8,
         "fail": 3,
         "warn": 2,
-        "manual": 3,
-        "na": 2,
+        "manual": 2,
+        "na": 3,
         "ready": false
       }
     },
@@ -1484,8 +1484,8 @@
           "detail": "Checked by the editor when reading"
         },
         "figures": {
-          "status": "manual",
-          "detail": "Checked by the editor when reading"
+          "status": "na",
+          "detail": "No images"
         },
         "image-rights": {
           "status": "na",
@@ -1508,8 +1508,8 @@
         "pass": 9,
         "fail": 4,
         "warn": 0,
-        "manual": 3,
-        "na": 2,
+        "manual": 2,
+        "na": 3,
         "ready": false
       }
     },
@@ -1568,8 +1568,8 @@
           "detail": "Checked by the editor when reading"
         },
         "figures": {
-          "status": "manual",
-          "detail": "Checked by the editor when reading"
+          "status": "na",
+          "detail": "No images"
         },
         "image-rights": {
           "status": "fail",
@@ -1592,8 +1592,8 @@
         "pass": 6,
         "fail": 7,
         "warn": 0,
-        "manual": 3,
-        "na": 2,
+        "manual": 2,
+        "na": 3,
         "ready": false
       }
     },
@@ -1652,8 +1652,8 @@
           "detail": "Checked by the editor when reading"
         },
         "figures": {
-          "status": "manual",
-          "detail": "Checked by the editor when reading"
+          "status": "na",
+          "detail": "No images"
         },
         "image-rights": {
           "status": "na",
@@ -1676,8 +1676,8 @@
         "pass": 6,
         "fail": 5,
         "warn": 1,
-        "manual": 3,
-        "na": 3,
+        "manual": 2,
+        "na": 4,
         "ready": false
       }
     }
