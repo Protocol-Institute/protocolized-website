@@ -6,6 +6,7 @@
 ## Upcoming
 
 ### Protocol Reader Vol. 2 (WIP, `/wip/protocol-reader-vol-2`)
+- **After Dec 20:** Venkat works through the editorial to-do at `wip/protocol-reader-vol-2/editorial-todo.md` (local only, gitignored).
 - **Add author emails** to project management (Venkat has them; next session). Decide where: `project.json` is public, so contact details must not go there.
 - **Sun Dec 20, 2026: editing-ready drafts due** (moved Nov 15 → Nov 30 → Dec 13 → Dec 20; page and v0.5 manuscript both updated 2026-12-10). After the deadline: sync, review `checks.json`, re-score readiness for changed drafts (stale flags), publish the next version.
 - New Drive files need a `project.json` entry before they're folded in; authors were asked to edit in place (the script keys drafts by Drive file ID).

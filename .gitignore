@@ -22,3 +22,4 @@ inbox/
 wip/*/archive/
 wip/*/build/
 scripts/wip/.fonts/
+wip/*/editorial-todo.md
