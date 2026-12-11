@@ -47,7 +47,7 @@ Front-end project management for working documents that will later become librar
 - **Source of truth:** `wip/<slug>/project.json`: metadata, `contents` (array order = TOC order; `part` groups), readiness scores (1–10, assessed by reading), `deadline`, `checklist`, `versions` (the changelog). Bundled into the Worker via `worker/src/wip.ts` (register new projects there), rendered by `worker/src/html/wip.tsx`.
 - **Intake** is a public-read Google Drive folder; drafts are keyed by **Drive file ID**, so authors edit in place. A new file is only reported, never auto-included: add a `contents` entry.
 - **Native Google Docs bypass gdown** (since 2026-11-12): Google stopped serving them via `drive.google.com/uc`, so `build-manuscript.py` lists the folder with gdown's private parser and exports native Docs from the Docs export URL. If a sync breaks after a gdown upgrade, look at `list_drive_folder()` first.
-- **Release:** `python3 scripts/wip/build-manuscript.py <slug>` (preview) → `--publish --message "…"`. The message is the page changelog, the manuscript's "What changed" note, **and** the git commit message; the script commits + pushes itself (rebasing onto the frequent c3po/Substack sync commits first). Only the latest PDF is served from R2 (`wip/<slug>/<slug>-vX.Y.pdf`; the previous one is deleted).
+- **Release:** `~/.local/venvs/protocolized-website/bin/python scripts/wip/build-manuscript.py <slug>` (preview) → `--publish --message "…"`. The message is the page changelog, the manuscript's "What changed" note, **and** the git commit message; the script commits + pushes itself (rebasing onto the frequent c3po/Substack sync commits first). Only the latest PDF is served from R2 (`wip/<slug>/<slug>-vX.Y.pdf`; the previous one is deleted).
 - **The repo is public; drafts never enter it.** `wip/<slug>/archive/versions/` (every manuscript) and `archive/chapters/` (latest synced drafts) are gitignored, local only (Dropbox-backed). Only the latest manuscript is tracked, at `wip/<slug>/<slug>.pdf`, so git history is the rewind. Don't put contributor contact details in `project.json`.
 - **Checklist page:** rendered at `/wip/<slug>/checklist` with a Markdown download at `/wip/<slug>/checklist.md` (generated from `project.json`); the project page only links to it.
 - **Checklist:** defined in `project.json`; automated items in `scripts/wip/draft_checks.py`, run by every build and standalone via `scripts/wip/check-drafts.py <slug> [--entry id -v]` → `checks.json`.
@@ -88,6 +88,15 @@ npm run build:css     # compile Tailwind → public/style.css
 npm run dev           # wrangler dev (local miniflare D1)
 npm run deploy        # build CSS + wrangler deploy (requires CLOUDFLARE_API_TOKEN)
 ```
+
+**Python scripts (local):** use this project's venv, never Homebrew's `python3` (it moves versions and drops packages):
+```sh
+~/.local/venvs/protocolized-website/bin/python scripts/<script>.py
+# rebuild if missing or broken:
+/opt/homebrew/bin/python3.14 -m venv ~/.local/venvs/protocolized-website
+~/.local/venvs/protocolized-website/bin/python -m pip install -r requirements.txt
+```
+Scripts that import only the standard library still run on plain `python3`. GitHub Actions and the c3po VM have their own environments.
 
 **D1 (from `worker/`, requires CLOUDFLARE_API_TOKEN):**
 ```sh

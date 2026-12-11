@@ -7,12 +7,12 @@
 
 ### Protocol Reader Vol. 2 (WIP, `/wip/protocol-reader-vol-2`)
 - **Add author emails** to project management (Venkat has them; next session). Decide where: `project.json` is public, so contact details must not go there.
-- **Sun Dec 13, 2026: editing-ready drafts due** (moved from Nov 15 → Nov 30 on 2026-10-29, → Dec 13 on 2026-11-12; page updated, manuscript PDF title page still says Nov 30 until the next release). After the deadline: sync, review `checks.json`, re-score readiness for changed drafts (stale flags), publish the next version.
+- **Sun Dec 20, 2026: editing-ready drafts due** (moved Nov 15 → Nov 30 → Dec 13 → Dec 20; page and v0.5 manuscript both updated 2026-12-10). After the deadline: sync, review `checks.json`, re-score readiness for changed drafts (stale flags), publish the next version.
 - New Drive files need a `project.json` entry before they're folded in; authors were asked to edit in place (the script keys drafts by Drive file ID).
 - Sathe and Dixon drafts are PDF-only: swap `source` to the editable file when it arrives.
 - Write the editor's Introduction (stub); fix Blygger draft's own title/references; Humboldt's essay needs references (Venkat revises).
 - **Figures check gaps (`check_figures`, PR #11):** mention pattern misses "Figures 1, 2, and 3" (last number), "Figures 1 through 3", "figs. 1 and 2"; caption pattern rejects "Figure 1a." and "Figure 1 — text" and accepts "Figure 1:" (confirm Jenna's book build does too); emoji range also flags ✓ ★ ♀. No current draft is affected; fix in `draft_checks.py` if an author disputes a result.
-- **Next `build-manuscript.py` run** fills in the new figures results and puts 6 new failures on the page (4 figures, 2 emoji). The authors will need to fix captions, in-text mentions and flags before Dec 13.
+- **Fixes authors owe by Dec 20, newly on the page in v0.5:** figure captions/mentions (*De-Dramatizing*, *Time Moves Down the Stack*, *Political Economy*), emoji flags (*Nature of Trust*, *Group Brains*). *Illegibility* passes every automated check, but its Figure 6 (photo of Hayakawa's ladder) is publisher-copyright by its own caption: `check_image_rights` misread "not openly licensed" as a license. Ask Atwater to replace it; fix the check.
 - Open questions in `docs/wip-projects-plan.md`: visibility of readiness notes, `/wip` graduation path, volume length (~238 pp).
 
 ### Carousel — next session

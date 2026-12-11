@@ -1,4 +1,4 @@
-#!/opt/homebrew/bin/python3
+#!/Users/Venkat/.local/venvs/protocolized-website/bin/python
 """
 check-drafts.py — run a WIP project's checklist against its synced drafts.
 
@@ -11,9 +11,9 @@ build-manuscript.py --publish runs the same checks and commits checks.json with
 the release, so a standalone run is for authors' and the editor's spot checks.
 
 Usage:
-  python3 scripts/wip/check-drafts.py protocol-reader-vol-2
-  python3 scripts/wip/check-drafts.py protocol-reader-vol-2 --entry blygger -v
-  python3 scripts/wip/check-drafts.py protocol-reader-vol-2 --no-links
+  ~/.local/venvs/protocolized-website/bin/python scripts/wip/check-drafts.py protocol-reader-vol-2
+  ~/.local/venvs/protocolized-website/bin/python scripts/wip/check-drafts.py protocol-reader-vol-2 --entry blygger -v
+  ~/.local/venvs/protocolized-website/bin/python scripts/wip/check-drafts.py protocol-reader-vol-2 --no-links
 """
 
 import argparse

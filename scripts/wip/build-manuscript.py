@@ -1,4 +1,4 @@
-#!/opt/homebrew/bin/python3
+#!/Users/Venkat/.local/venvs/protocolized-website/bin/python
 """
 build-manuscript.py — fold updated drafts into a new versioned working manuscript.
 
@@ -49,11 +49,11 @@ Versions are 0.N while gathering drafts. 1.0 is reserved for the version judged
 ready to move to editing; that call is a human one (set "stage" in project.json).
 
 Usage:
-  python3 scripts/wip/build-manuscript.py protocol-reader-vol-2              # preview
-  python3 scripts/wip/build-manuscript.py protocol-reader-vol-2 --publish \
+  ~/.local/venvs/protocolized-website/bin/python scripts/wip/build-manuscript.py protocol-reader-vol-2              # preview
+  ~/.local/venvs/protocolized-website/bin/python scripts/wip/build-manuscript.py protocol-reader-vol-2 --publish \
       --message "Added Humboldt's laws essay; Kronovet revision folded in"
-  python3 scripts/wip/build-manuscript.py protocol-reader-vol-2 --no-fetch   # use synced copies
-  python3 scripts/wip/build-manuscript.py protocol-reader-vol-2 --force      # rebuild with no changes
+  ~/.local/venvs/protocolized-website/bin/python scripts/wip/build-manuscript.py protocol-reader-vol-2 --no-fetch   # use synced copies
+  ~/.local/venvs/protocolized-website/bin/python scripts/wip/build-manuscript.py protocol-reader-vol-2 --force      # rebuild with no changes
 
 Requires: pandoc, weasyprint (CLI), PyMuPDF (fitz), Pillow, gdown.
 """

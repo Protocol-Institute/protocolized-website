@@ -1,4 +1,4 @@
-#!/opt/homebrew/bin/python3
+#!/Users/Venkat/.local/venvs/protocolized-website/bin/python
 """
 make-placeholder-cover.py — generate a placeholder cover for a work-in-progress project.
 
@@ -11,8 +11,8 @@ With --upload, puts it on R2 at wip/<slug>/cover.jpg (served from
 files.protocolized.io), the URL project.json's "cover" field points at.
 
 Usage:
-  python3 scripts/wip/make-placeholder-cover.py protocol-reader-vol-2
-  python3 scripts/wip/make-placeholder-cover.py protocol-reader-vol-2 --upload
+  ~/.local/venvs/protocolized-website/bin/python scripts/wip/make-placeholder-cover.py protocol-reader-vol-2
+  ~/.local/venvs/protocolized-website/bin/python scripts/wip/make-placeholder-cover.py protocol-reader-vol-2 --upload
 """
 
 import argparse
