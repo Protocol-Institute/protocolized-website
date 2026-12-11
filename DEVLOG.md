@@ -515,3 +515,23 @@ A build log for protocolized.io — how the magazine and resource library site w
 - Only `deadline.date` in `project.json` changed; the page, `/checklist` and `checklist.md` all read it, verified live. The manuscript PDF's title page and the v0.4 changelog still say November 30 — the former until the next release, the latter deliberately (it's a historical record).
 
 ---
+
+## Session 31: Project Python environment; Protocol Reader v0.5, deadline to Dec 20
+
+*2026-12-10*
+
+**Tracks:** operations
+
+- Homebrew moved `python3` from 3.14 to 3.15 on 2026-12-05 and left installed packages behind, breaking `build-manuscript.py` and every local script that needs Pillow, PyMuPDF, gdown, requests or feedparser. Packages are now pinned in `requirements.txt` and run from `~/.local/venvs/protocolized-website` (Python 3.14, outside Dropbox). Only the `scripts/wip/` shebangs point at it: other scripts keep theirs because the c3po VM runs some of them. Standard-library scripts and GitHub Actions are unaffected.
+
+- Released at 292 pages with revised drafts from Atwater and Stevenson. Atwater uploaded the revision as a *new* Drive file and removed the old one, which breaks the edit-in-place assumption: drafts are keyed by Drive file ID, so the sync reported one NEW and one MISSING file and the entry's `source.id` was repointed by hand. First release to carry the figures check. Readiness notes for both re-assessed; scores unchanged.
+
+- Changed in `project.json` before the release, so the page, checklist and manuscript title page now agree (they had diverged since the November 12 move).
+
+- `wip/&lt;slug&gt;/editorial-todo.md` is gitignored: it is candid about named authors' drafts and the repo is public. Work on it starts after the deadline.
+
+- `check_image_rights` passed a caption reading not openly licensed as a license statement. Not fixed yet; tracked in `status-vgr.md`.
+
+- `backfill-thumbnails.py` follows Substack's change from `offset` to cursor paging. No other script here uses `offset`.
+
+---

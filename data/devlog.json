@@ -1071,6 +1071,46 @@
           "html": "Only <code>deadline.date</code> in <code>project.json</code> changed; the page, <code>/checklist</code> and <code>checklist.md</code> all read it, verified live. The manuscript PDF's title page and the v0.4 changelog still say November 30 — the former until the next release, the latter deliberately (it's a historical record)."
         }
       ]
+    },
+    {
+      "id": 30,
+      "sort_key": 31.0,
+      "label": "Session 31",
+      "title": "Project Python environment; Protocol Reader v0.5, deadline to Dec 20",
+      "date": "2026-12-10",
+      "time_pt": "",
+      "tracks": [
+        "operations"
+      ],
+      "costs_usd": {},
+      "vector_counts": {},
+      "deployed": true,
+      "items": [
+        {
+          "title": "Project venv for local Python:",
+          "html": "Homebrew moved <code>python3</code> from 3.14 to 3.15 on 2026-12-05 and left installed packages behind, breaking <code>build-manuscript.py</code> and every local script that needs Pillow, PyMuPDF, gdown, requests or feedparser. Packages are now pinned in <code>requirements.txt</code> and run from <code>~/.local/venvs/protocolized-website</code> (Python 3.14, outside Dropbox). Only the <code>scripts/wip/</code> shebangs point at it: other scripts keep theirs because the c3po VM runs some of them. Standard-library scripts and GitHub Actions are unaffected."
+        },
+        {
+          "title": "Protocol Reader v0.5:",
+          "html": "Released at 292 pages with revised drafts from Atwater and Stevenson. Atwater uploaded the revision as a <em>new</em> Drive file and removed the old one, which breaks the edit-in-place assumption: drafts are keyed by Drive file ID, so the sync reported one NEW and one MISSING file and the entry's <code>source.id</code> was repointed by hand. First release to carry the figures check. Readiness notes for both re-assessed; scores unchanged."
+        },
+        {
+          "title": "Deadline → Sunday, December 20, 2026:",
+          "html": "Changed in <code>project.json</code> before the release, so the page, checklist and manuscript title page now agree (they had diverged since the November 12 move)."
+        },
+        {
+          "title": "Editorial to-do kept out of git:",
+          "html": "<code>wip/&lt;slug&gt;/editorial-todo.md</code> is gitignored: it is candid about named authors' drafts and the repo is public. Work on it starts after the deadline."
+        },
+        {
+          "title": "Known gap — image-rights check:",
+          "html": "<code>check_image_rights</code> passed a caption reading <q>not openly licensed</q> as a license statement. Not fixed yet; tracked in <code>status-vgr.md</code>."
+        },
+        {
+          "title": "PR #12 merged:",
+          "html": "<code>backfill-thumbnails.py</code> follows Substack's change from <code>offset</code> to cursor paging. No other script here uses <code>offset</code>."
+        }
+      ]
     }
   ]
 }
