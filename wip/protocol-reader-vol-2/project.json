@@ -268,8 +268,8 @@
       },
       "readiness": {
         "score": 9,
-        "note": "v2 adds subtitle, abstract, bio, AI-assistance note and references; all 14 figures now captioned “Figure N.” with a license line. Most figures are AI-generated, marked CC BY 4.0 “where applicable”.",
-        "assessed": "2026-12-19",
+        "note": "Full read of v2: polished and complete, with abstract, bio, references, licensing and AI notes, and all 14 figures captioned. Left to do: mention Figures 1–6 in the text, put the AI note in the standard form, and add page numbers to the direct quotations.",
+        "assessed": "2026-12-20",
         "assessed_hash": "a1bf085b44194b37",
         "stale": false
       }
@@ -399,11 +399,11 @@
         "name": "Regenerative Labor and New Institutions.docx"
       },
       "readiness": {
-        "score": 4,
-        "note": "Core sections drafted; the later sections are still partly outline, with open notes-to-self for citations and planned discussions.",
-        "assessed": "2026-10-19",
-        "assessed_hash": "cd23efc5622db5b5",
-        "stale": true
+        "score": 7,
+        "note": "Now a complete essay: definition, Ostrom and Beer, a close read of Chore Wheel, Sage House outcomes, a DAO retrospective and a conclusion. Missing the title line, talk note, abstract, bio and a references list (sources are named in the text or footnoted as bare URLs). Needs a copyedit.",
+        "assessed": "2026-12-20",
+        "assessed_hash": "9fc6145cdaf439cf",
+        "stale": false
       }
     },
     {
@@ -513,10 +513,10 @@
       },
       "readiness": {
         "score": 6,
-        "note": "Complete arc with references. Needs a line edit and a check of fieldwork dates.",
-        "assessed": "2026-10-19",
-        "assessed_hash": "d19ede5782a52850",
-        "stale": true
+        "note": "Has an abstract and bio now, but neither is labelled, and the bio sits before the essay. The fieldwork dates still disagree (2017–2020, 2017–2022, 2017–2019; two years vs three). Short at about 2,100 words; needs a line edit.",
+        "assessed": "2026-12-20",
+        "assessed_hash": "f24e9c71bed9a17f",
+        "stale": false
       }
     },
     {
@@ -534,11 +534,11 @@
         "name": "The-Indelible-Importance-of-Illegibility 02026-DEC-09.docx"
       },
       "readiness": {
-        "score": 7,
-        "note": "The main essay is polished, and now has an abstract and captioned, credited figures. The appendices still roughly double the length; which of them stay is an editorial decision. Figure 6 is under publisher's copyright and needs replacing.",
-        "assessed": "2026-12-10",
-        "assessed_hash": "8adf199df8250d15",
-        "stale": true
+        "score": 8,
+        "note": "The publisher-copyright Hayakawa photo is gone: Figure 6 is now two diagrams by the author (river and valve ladders), but the two images share one caption, so each needs its own. Main essay polished; the appendices (A–D, 'Gold', '42') still roughly double the length, and which stay is an editorial decision.",
+        "assessed": "2026-12-20",
+        "assessed_hash": "367365e190038da1",
+        "stale": false
       }
     },
     {
@@ -556,11 +556,11 @@
         "name": "Continuity Infrastructure - Ruthvik Peddawandla.docx"
       },
       "readiness": {
-        "score": 6,
-        "note": "Clean, complete prose, but abstract: it would benefit from more examples and sources.",
-        "assessed": "2026-10-19",
-        "assessed_hash": "1d7b5ae3ab77efb5",
-        "stale": true
+        "score": 8,
+        "note": "Much improved: now has an abstract, sources woven through (Kreutler, Stiegler, Gadamer, Warburg via Saxl) and a references list, with a concrete close in the author's own project. Careful, well-paced prose; the AI note is frank but not in the standard form.",
+        "assessed": "2026-12-20",
+        "assessed_hash": "cd7350e1a264e071",
+        "stale": false
       }
     },
     {
