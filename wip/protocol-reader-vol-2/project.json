@@ -263,14 +263,14 @@
       "talk": "time-moves-down-the-stack",
       "source": {
         "kind": "gdrive",
-        "id": "1qy-02V0vkRs8MRcw-YZuxNibW69TJnKJ",
-        "name": "Time Moves Down the Stack_Florian Lohse.docx"
+        "id": "1g-hnvfk8mCM5weGS-7SDMCTYMGzcpnEo",
+        "name": "Time Moves Down the Stack_Florian Lohse_v2-FINAL.docx"
       },
       "readiness": {
-        "score": 8,
-        "note": "Polished and complete, with many figures. A few empty headings and figure captions to tidy.",
-        "assessed": "2026-10-19",
-        "assessed_hash": "a89aef76bf82e608",
+        "score": 9,
+        "note": "v2 adds subtitle, abstract, bio, AI-assistance note and references; all 14 figures now captioned “Figure N.” with a license line. Most figures are AI-generated, marked CC BY 4.0 “where applicable”.",
+        "assessed": "2026-12-19",
+        "assessed_hash": "a1bf085b44194b37",
         "stale": false
       }
     },
@@ -315,6 +315,28 @@
         "note": "Complete argument with sources and an AI-assistance note. Needs a title line and section breaks; it is one continuous run of prose.",
         "assessed": "2026-10-19",
         "assessed_hash": "5b4ee1f6c30cb08e",
+        "stale": false
+      }
+    },
+    {
+      "id": "attention-as-natural-law",
+      "part": "new-nature",
+      "title": "Attention as Natural Law: Certification as a Protocol for Human Perceptual Limits",
+      "authors": [
+        "Amber Case"
+      ],
+      "summary": "Treats the limits of human attention as New Nature, and the Calm Tech Institute’s certification as a protocol for holding products to them.",
+      "talk": "attention-as-natural-law",
+      "source": {
+        "kind": "gdrive",
+        "id": "1q-KQ39mrQiH_n12ENOJ1Uui8OZ9_fLSv",
+        "name": "Attention as Natural Law_ Certification as a Protocol for Human Perceptual Limits.pdf"
+      },
+      "readiness": {
+        "score": 7,
+        "note": "Complete and readable, with talk note and bio. No abstract, references list or AI-assistance note (sources cited inline); principle 8 has a duplicated heading. Supplied as PDF, so an editable file is still needed.",
+        "assessed": "2026-12-19",
+        "assessed_hash": "8671443fb0b2c8ab",
         "stale": false
       }
     },
@@ -381,7 +403,7 @@
         "note": "Core sections drafted; the later sections are still partly outline, with open notes-to-self for citations and planned discussions.",
         "assessed": "2026-10-19",
         "assessed_hash": "cd23efc5622db5b5",
-        "stale": false
+        "stale": true
       }
     },
     {
@@ -494,7 +516,7 @@
         "note": "Complete arc with references. Needs a line edit and a check of fieldwork dates.",
         "assessed": "2026-10-19",
         "assessed_hash": "d19ede5782a52850",
-        "stale": false
+        "stale": true
       }
     },
     {
@@ -516,7 +538,7 @@
         "note": "The main essay is polished, and now has an abstract and captioned, credited figures. The appendices still roughly double the length; which of them stay is an editorial decision. Figure 6 is under publisher's copyright and needs replacing.",
         "assessed": "2026-12-10",
         "assessed_hash": "8adf199df8250d15",
-        "stale": false
+        "stale": true
       }
     },
     {
@@ -538,7 +560,7 @@
         "note": "Clean, complete prose, but abstract: it would benefit from more examples and sources.",
         "assessed": "2026-10-19",
         "assessed_hash": "1d7b5ae3ab77efb5",
-        "stale": false
+        "stale": true
       }
     },
     {
@@ -659,9 +681,26 @@
   ],
   "versions": [
     {
+      "version": "0.6",
+      "date": "2026-12-19",
+      "file": "https://files.protocolized.io/wip/protocol-reader-vol-2/protocol-reader-vol-2-v0.6.pdf",
+      "pages": 307,
+      "added": [
+        "attention-as-natural-law"
+      ],
+      "updated": [
+        "time-moves-down-the-stack",
+        "regenerative-labor-and-new-institutions",
+        "oil-uni-and-tv",
+        "indelible-importance-of-illegibility",
+        "continuity-infrastructure"
+      ],
+      "message": "Added Attention as Natural Law by Amber Case. New version of Time Moves Down the Stack, with an abstract, author bio, references and figure captions. Revised drafts of Continuity Infrastructure, Regenerative Labor and New Institutions, Oil, Uni and TV, and The Indelible Importance of Illegibility."
+    },
+    {
       "version": "0.5",
       "date": "2026-12-10",
-      "file": "https://files.protocolized.io/wip/protocol-reader-vol-2/protocol-reader-vol-2-v0.5.pdf",
+      "file": null,
       "pages": 292,
       "added": [],
       "updated": [

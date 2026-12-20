@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10",
+  "generated": "2026-12-19",
   "entries": {
     "de-dramatizing-the-digital": {
       "results": {
@@ -176,24 +176,24 @@
           "detail": "Time Moves Down the Stack"
         },
         "byline": {
-          "status": "fail",
-          "detail": "Not named near the top: Florian Lohse"
+          "status": "pass",
+          "detail": ""
         },
         "talk-note": {
           "status": "pass",
           "detail": ""
         },
         "abstract": {
-          "status": "fail",
-          "detail": "No abstract"
+          "status": "pass",
+          "detail": "125 words"
         },
         "bio": {
-          "status": "fail",
-          "detail": "No “About the author” section"
+          "status": "pass",
+          "detail": ""
         },
         "headings": {
-          "status": "fail",
-          "detail": "3 empty heading(s)"
+          "status": "pass",
+          "detail": "11 sections"
         },
         "no-placeholders": {
           "status": "pass",
@@ -205,11 +205,11 @@
         },
         "length": {
           "status": "pass",
-          "detail": "3,338 words"
+          "detail": "3,709 words"
         },
         "references": {
           "status": "pass",
-          "detail": "10 entries"
+          "detail": "14 entries"
         },
         "ref-style": {
           "status": "manual",
@@ -217,7 +217,7 @@
         },
         "links": {
           "status": "pass",
-          "detail": "4 links"
+          "detail": "6 links"
         },
         "claims": {
           "status": "manual",
@@ -225,11 +225,11 @@
         },
         "figures": {
           "status": "fail",
-          "detail": "14 of 14 image(s) without a caption below starting “Figure N.” (image 1, 2, 3, 4, 5, 6…)"
+          "detail": "not mentioned in the text: figure 1, figure 2, figure 3, figure 4, figure 5, figure 6"
         },
         "image-rights": {
-          "status": "fail",
-          "detail": "14 image(s), 0 open-license statement(s) found in the text"
+          "status": "pass",
+          "detail": "14 image(s), each with an open license stated"
         },
         "editable-source": {
           "status": "pass",
@@ -241,12 +241,12 @@
         },
         "ai-note": {
           "status": "fail",
-          "detail": "Has a process note (“Process note”) but not in the standard “AI assistance” form"
+          "detail": "Has a process note (“written with Claude”) but not in the standard “AI assistance” form"
         }
       },
       "summary": {
-        "pass": 9,
-        "fail": 7,
+        "pass": 14,
+        "fail": 2,
         "warn": 0,
         "manual": 2,
         "na": 0,
@@ -418,6 +418,90 @@
         "warn": 2,
         "manual": 2,
         "na": 2,
+        "ready": false
+      }
+    },
+    "attention-as-natural-law": {
+      "results": {
+        "title": {
+          "status": "manual",
+          "detail": "PDF: check in the editable file"
+        },
+        "byline": {
+          "status": "pass",
+          "detail": ""
+        },
+        "talk-note": {
+          "status": "fail",
+          "detail": "No line naming the symposium talk"
+        },
+        "abstract": {
+          "status": "fail",
+          "detail": "No abstract"
+        },
+        "bio": {
+          "status": "fail",
+          "detail": "No “About the author” section"
+        },
+        "headings": {
+          "status": "manual",
+          "detail": "PDF: check in the editable file"
+        },
+        "no-placeholders": {
+          "status": "pass",
+          "detail": ""
+        },
+        "no-status-labels": {
+          "status": "pass",
+          "detail": ""
+        },
+        "length": {
+          "status": "pass",
+          "detail": "2,659 words"
+        },
+        "references": {
+          "status": "fail",
+          "detail": "No References section"
+        },
+        "ref-style": {
+          "status": "manual",
+          "detail": "Checked by the editor when reading"
+        },
+        "links": {
+          "status": "na",
+          "detail": "No links"
+        },
+        "claims": {
+          "status": "manual",
+          "detail": "Checked by the editor when reading"
+        },
+        "figures": {
+          "status": "na",
+          "detail": "No images"
+        },
+        "image-rights": {
+          "status": "na",
+          "detail": "No images"
+        },
+        "editable-source": {
+          "status": "fail",
+          "detail": "Supplied as PDF only"
+        },
+        "no-contact": {
+          "status": "pass",
+          "detail": ""
+        },
+        "ai-note": {
+          "status": "na",
+          "detail": "No AI assistance noted"
+        }
+      },
+      "summary": {
+        "pass": 5,
+        "fail": 5,
+        "warn": 0,
+        "manual": 4,
+        "na": 4,
         "ready": false
       }
     },
@@ -616,8 +700,8 @@
           "detail": "5 sections"
         },
         "no-placeholders": {
-          "status": "fail",
-          "detail": "12 found, e.g. [ Reference some scholars ]; [ cite other coliving operators – higher rents, worse ameni…; [ Cite structures & cultures paper ]; [ Talk about Seth’s research into observing violations; rev…"
+          "status": "pass",
+          "detail": ""
         },
         "no-status-labels": {
           "status": "pass",
@@ -625,7 +709,7 @@
         },
         "length": {
           "status": "pass",
-          "detail": "2,942 words"
+          "detail": "3,840 words"
         },
         "references": {
           "status": "fail",
@@ -637,7 +721,7 @@
         },
         "links": {
           "status": "pass",
-          "detail": "1 links"
+          "detail": "3 links"
         },
         "claims": {
           "status": "manual",
@@ -665,8 +749,8 @@
         }
       },
       "summary": {
-        "pass": 7,
-        "fail": 6,
+        "pass": 8,
+        "fail": 5,
         "warn": 0,
         "manual": 2,
         "na": 3,
@@ -1045,7 +1129,7 @@
         },
         "length": {
           "status": "warn",
-          "detail": "1,793 words (guideline 2,500–7,500)"
+          "detail": "2,114 words (guideline 2,500–7,500)"
         },
         "references": {
           "status": "pass",
@@ -1129,7 +1213,7 @@
         },
         "length": {
           "status": "pass",
-          "detail": "6,920 words"
+          "detail": "6,926 words"
         },
         "references": {
           "status": "pass",
@@ -1148,12 +1232,12 @@
           "detail": "Checked by the editor when reading"
         },
         "figures": {
-          "status": "warn",
-          "detail": "7 image(s) under 300 dpi at the size placed, e.g. image 1 at 224 dpi (supply a larger file, or size it smaller)"
+          "status": "fail",
+          "detail": "1 of 8 image(s) without a caption below starting “Figure N.” (image 6)"
         },
         "image-rights": {
           "status": "pass",
-          "detail": "7 image(s), each with an open license stated"
+          "detail": "8 image(s), each with an open license stated"
         },
         "editable-source": {
           "status": "pass",
@@ -1170,11 +1254,11 @@
       },
       "summary": {
         "pass": 14,
-        "fail": 0,
-        "warn": 2,
+        "fail": 1,
+        "warn": 1,
         "manual": 2,
         "na": 0,
-        "ready": true
+        "ready": false
       }
     },
     "continuity-infrastructure": {
@@ -1184,24 +1268,24 @@
           "detail": "Continuity Infrastructure"
         },
         "byline": {
-          "status": "fail",
-          "detail": "Not named near the top: Ruthvik Peddawandla"
+          "status": "pass",
+          "detail": ""
         },
         "talk-note": {
           "status": "pass",
           "detail": ""
         },
         "abstract": {
-          "status": "fail",
-          "detail": "No abstract"
+          "status": "pass",
+          "detail": "103 words"
         },
         "bio": {
-          "status": "fail",
-          "detail": "No “About the author” section"
+          "status": "pass",
+          "detail": ""
         },
         "headings": {
-          "status": "fail",
-          "detail": "sections aren't marked with Heading 2"
+          "status": "pass",
+          "detail": "11 sections"
         },
         "no-placeholders": {
           "status": "pass",
@@ -1212,20 +1296,20 @@
           "detail": ""
         },
         "length": {
-          "status": "warn",
-          "detail": "1,929 words (guideline 2,500–7,500)"
+          "status": "pass",
+          "detail": "3,008 words"
         },
         "references": {
-          "status": "fail",
-          "detail": "No References section"
+          "status": "pass",
+          "detail": "8 entries"
         },
         "ref-style": {
           "status": "manual",
           "detail": "Checked by the editor when reading"
         },
         "links": {
-          "status": "fail",
-          "detail": "1 of 1 broken: https://summerofprotocols.com/artificial-memory-web"
+          "status": "warn",
+          "detail": "4 of 5 verified; 1 couldn't be checked automatically (blocked or slow)"
         },
         "claims": {
           "status": "manual",
@@ -1248,17 +1332,17 @@
           "detail": ""
         },
         "ai-note": {
-          "status": "fail",
-          "detail": "Has a process note (“Edited extensively with ChatGPT”) but not in the standard “AI assistance” form"
+          "status": "pass",
+          "detail": ""
         }
       },
       "summary": {
-        "pass": 6,
-        "fail": 7,
+        "pass": 13,
+        "fail": 0,
         "warn": 1,
         "manual": 2,
         "na": 2,
-        "ready": false
+        "ready": true
       }
     },
     "book-as-a-protocol-stack": {
