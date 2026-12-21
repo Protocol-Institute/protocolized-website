@@ -26,6 +26,8 @@ export interface WipEntry {
   source: { kind: string; id?: string; name?: string; path?: string };
   readiness: WipReadiness;
   checklist?: boolean;
+  /** Left out of the manuscript; listed under "Dropped" below the contents. */
+  dropped?: boolean;
 }
 
 // One changelog entry per published manuscript. `message` is also the git

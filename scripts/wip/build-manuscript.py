@@ -411,6 +411,12 @@ def main() -> None:
     if not args.no_fetch:
         fetch_sources(project, chapters)
 
+    # Entries marked "dropped" stay in project.json (and keep their lock hashes, so a
+    # draft that comes back isn't reported as changed) but are left out of the
+    # manuscript: no chapter, no checks, listed under "Dropped" at the foot of Contents.
+    active = [e for e in project["contents"] if not e.get("dropped")]
+    dropped = [e for e in project["contents"] if e.get("dropped")]
+
     # What changed since the last published version?
     paths, hashes, changed = {}, {}, []
     for e in project["contents"]:
@@ -420,10 +426,11 @@ def main() -> None:
             print(f"  no draft for {e['id']}")
             continue
         hashes[e["id"]] = content_hash(p)
-        if lock.get(e["id"], {}).get("hash") != hashes[e["id"]]:
+        if lock.get(e["id"], {}).get("hash") != hashes[e["id"]] and not e.get("dropped"):
             changed.append(e["id"])
     print("Running the checklist…")
-    checks = draft_checks.run_checks(project, project_dir, chapters, not args.no_links, source_path)
+    checks = draft_checks.run_checks({**project, "contents": active}, project_dir, chapters,
+                                     not args.no_links, source_path)
     checks_path = project_dir / "checks.json"
     checks_path.write_text(json.dumps({"generated": dt.date.today().isoformat(), "entries": checks},
                                       indent=2, ensure_ascii=False) + "\n")
@@ -433,7 +440,9 @@ def main() -> None:
     updated = [i for i in changed if i in lock]
 
     version = next_version(project)
-    print(f"\n{len(changed)} of {len(project['contents'])} drafts new or changed since "
+    if dropped:
+        print(f"  {len(dropped)} dropped, left out: {', '.join(e['id'] for e in dropped)}")
+    print(f"\n{len(changed)} of {len(active)} drafts new or changed since "
           f"{'v' + project['versions'][0]['version'] if project['versions'] else 'the start'}: "
           f"{', '.join(changed) or '—'}")
     if not changed and not args.force:
@@ -449,7 +458,7 @@ def main() -> None:
         tmp = Path(tmp)
         chapter_pdfs = []
         n = 0
-        for e in project["contents"]:
+        for e in active:
             if e["part"] != "front":
                 n += 1
             p = paths[e["id"]]
@@ -483,7 +492,7 @@ def main() -> None:
         # 3. Front matter, now that page numbers are known.
         parts = {p["id"]: p["title"] for p in project.get("parts", [])}
         toc_rows, cur_part, n = [], None, 0
-        for e in project["contents"]:
+        for e in active:
             if e["part"] != cur_part:
                 cur_part = e["part"]
                 if parts.get(cur_part):
@@ -496,7 +505,13 @@ def main() -> None:
                 f"<tr><td style='width:1.6em'>{num}</td><td>{esc(e['title'])}{mark}<br><span class='au'>{esc(authors_str(e['authors']))}</span></td>"
                 f"<td class='rd'>{e['readiness']['score']}/10</td><td class='pg'>{starts[e['id']]}</td></tr>"
             )
-        scores = [e["readiness"]["score"] for e in project["contents"]]
+        if dropped:
+            toc_rows.append("<tr class='part'><td colspan='4'>Dropped (not in this version)</td></tr>")
+            toc_rows += [
+                f"<tr><td></td><td>{esc(e['title'])}<br><span class='au'>{esc(authors_str(e['authors']))}</span></td>"
+                f"<td class='rd'>{e['readiness']['score']}/10</td><td class='pg'>—</td></tr>"
+                for e in dropped]
+        scores = [e["readiness"]["score"] for e in active]
         names = {e["id"]: e["title"] for e in project["contents"]}
         history = "".join(
             f"<li><b>v{esc(v['version'])}</b> · {esc(v['date'])} · {esc(v.get('message', ''))}</li>"
@@ -578,7 +593,7 @@ def main() -> None:
                 outline.append([1, "Checklist for the next draft", i + 1])
                 break
         cur_part = None
-        for e in project["contents"]:
+        for e in active:
             level = 1
             if parts.get(e["part"]):
                 if e["part"] != cur_part:

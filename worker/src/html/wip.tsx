@@ -10,8 +10,13 @@ function authorList(authors: string[]): string {
   return `${authors.slice(0, -1).join(", ")}, and ${authors[authors.length - 1]}`;
 }
 
+/** Entries in the manuscript; dropped ones are listed separately and not counted. */
+function inBook(p: WipProject): WipEntry[] {
+  return p.contents.filter((e) => !e.dropped);
+}
+
 function meanReadiness(p: WipProject): number {
-  const s = p.contents.map((e) => e.readiness.score);
+  const s = inBook(p).map((e) => e.readiness.score);
   return s.reduce((a, b) => a + b, 0) / s.length;
 }
 
@@ -55,7 +60,7 @@ export function WipIndexPage({ currentPath, projects }: { currentPath: string; p
                   {p.subtitle && <p class="font-sans text-sm text-secondary italic mb-2">{p.subtitle}</p>}
                   <StagePill stage={p.stage} />
                   <p class="font-sans text-sm text-secondary mt-2">
-                    {p.contents.length} pieces · mean readiness {meanReadiness(p).toFixed(1)}/10
+                    {inBook(p).length} pieces · mean readiness {meanReadiness(p).toFixed(1)}/10
                     {p.versions[0] && ` · draft v${p.versions[0].version}`}
                   </p>
                   {p.deadline && (
@@ -250,7 +255,8 @@ function EntryRow({ project, entry, num }: { project: WipProject; entry: WipEntr
 export function WipProjectPage({ currentPath, project }: { currentPath: string; project: WipProject }) {
   const latest = project.versions[0];
   const mean = meanReadiness(project);
-  const ready = project.contents.filter((e) => e.readiness.score >= 8).length;
+  const ready = inBook(project).filter((e) => e.readiness.score >= 8).length;
+  const dropped = project.contents.filter((e) => e.dropped);
   const parts = project.parts.length ? project.parts : [{ id: "", title: "" }];
   let n = 0;
 
@@ -339,7 +345,7 @@ export function WipProjectPage({ currentPath, project }: { currentPath: string; 
             <dl class="grid grid-cols-2 sm:grid-cols-4 gap-4 max-w-2xl mb-10">
               <div>
                 <dt class="font-sans text-xs text-secondary">Pieces</dt>
-                <dd class="font-serif text-3xl text-dark">{project.contents.length}</dd>
+                <dd class="font-serif text-3xl text-dark">{inBook(project).length}</dd>
               </div>
               <div>
                 <dt class="font-sans text-xs text-secondary">Mean readiness</dt>
@@ -363,7 +369,7 @@ export function WipProjectPage({ currentPath, project }: { currentPath: string; 
             <h2 class="font-serif text-2xl text-dark mb-1">Contents</h2>
             <p class="font-sans text-xs text-secondary mb-4">Provisional order.</p>
             {parts.map((part) => {
-              const entries = project.contents.filter((e) => !part.id || e.part === part.id);
+              const entries = inBook(project).filter((e) => !part.id || e.part === part.id);
               if (!entries.length) return null;
               return (
                 <section class="mb-4">
@@ -379,6 +385,16 @@ export function WipProjectPage({ currentPath, project }: { currentPath: string; 
                 </section>
               );
             })}
+
+            {dropped.length > 0 && (
+              <section class="mb-4">
+                <h3 class="font-sans text-xs uppercase tracking-wider text-secondary mt-8 mb-1">Dropped</h3>
+                <p class="font-sans text-xs text-secondary mb-1">Not in the current manuscript.</p>
+                <ol>
+                  {dropped.map((e) => <EntryRow project={project} entry={e} num={null} />)}
+                </ol>
+              </section>
+            )}
 
             <section class="mt-10 p-5 bg-primary-light/60 rounded-lg max-w-prose">
               <h2 class="font-sans text-sm font-medium text-dark mb-2">About the readiness scores</h2>
