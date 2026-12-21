@@ -24,7 +24,7 @@ url: "https://www.youtube.com/watch?v=S8wrpEpXRrM"
 thumbnail: "https://files.protocolized.io/covers/yt-S8wrpEpXRrM.jpg"
 ---
 
-**Recording:** [Watch on YouTube](https://www.youtube.com/watch?v=S8wrpEpXRrM) (33:20)  
+**Recording:** [Watch on YouTube](https://www.youtube.com/watch?v=S8wrpEpXRrM) (33:21)  
 **Event:** [Protocol Symposium 2026](https://protocol-institute.org/events/protocol-symposium-2026/), Friday, September 25, 2026
 
 ## Slides and papers
