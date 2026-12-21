@@ -263,36 +263,36 @@
       "talk": "time-moves-down-the-stack",
       "source": {
         "kind": "gdrive",
-        "id": "1g-hnvfk8mCM5weGS-7SDMCTYMGzcpnEo",
-        "name": "Time Moves Down the Stack_Florian Lohse_v2-FINAL.docx"
+        "id": "1oCdLItITUnADaKjQKDsk5jgHOd7PcHBXNNDmiKB98dw",
+        "name": "Time Moves Down the Stack_Florian Lohse_final.docx"
       },
       "readiness": {
         "score": 9,
         "note": "Full read of v2: polished and complete, with abstract, bio, references, licensing and AI notes, and all 14 figures captioned. Left to do: mention Figures 1–6 in the text, put the AI note in the standard form, and add page numbers to the direct quotations.",
         "assessed": "2026-12-20",
         "assessed_hash": "a1bf085b44194b37",
-        "stale": false
+        "stale": true
       }
     },
     {
-      "id": "borrowing-courage-from-the-future",
+      "id": "prime-radiant",
       "part": "new-nature",
-      "title": "Borrowing Courage from the Future",
+      "title": "Prime Radiant: Tools for Inhabiting the Future",
       "authors": [
         "Aneesh Sathe"
       ],
-      "summary": "Revisiting a scene generated with the Prime Radiant, argues that a useful prophecy shows what a future would ask of us, not just whether it will come true.",
+      "summary": "Argues for prophecy over prediction: futures grounded in a library of past institutional machines, detailed enough to inhabit and open to inspection.",
       "talk": "building-psychohistory-an-infrastructure-field-report",
       "source": {
         "kind": "gdrive",
-        "id": "1Yu3b9iV3HCnQG_ihke7j8a_niTfIq-R8",
-        "name": "borrowing-courage-from-the-future.pdf"
+        "id": "1IaorVwZqg8QzPUdetJG0ii4DMFopBbnZ",
+        "name": "Prime Radiant essay-2026-12-19.docx"
       },
       "readiness": {
-        "score": 8,
-        "note": "Typeset 18-page draft with figures and notes. Supplied as PDF only, so edits will need the source file. Author name not yet on the document.",
-        "assessed": "2026-10-19",
-        "assessed_hash": "241359118d6cbe33",
+        "score": 6,
+        "note": "Replaces Borrowing Courage from the Future (removed from the folder). Original and vivid, with a worked 2045 case, but rough: typos and broken sentences throughout, and no abstract, references, bio or AI-assistance note.",
+        "assessed": "2026-12-21",
+        "assessed_hash": "d1bd2051cae03261",
         "stale": false
       }
     },
@@ -316,7 +316,8 @@
         "assessed": "2026-10-19",
         "assessed_hash": "5b4ee1f6c30cb08e",
         "stale": false
-      }
+      },
+      "dropped": true
     },
     {
       "id": "attention-as-natural-law",
@@ -351,15 +352,15 @@
       "talk": "the-political-economy-of-protocols",
       "source": {
         "kind": "gdrive",
-        "id": "1F1jITVDoTenuFyU7juKHD53Dcg_Wwmfq2Xhq8n6C344",
-        "name": "The Political Economy of Protocols (draft 2026-10-15).docx"
+        "id": "1NYWq58jJp63RY92F1_xYBwfwDQ3sTpQStq4eeXJcWUw",
+        "name": "Dec 20 - Political Economy of Protocols - Van Epps.docx"
       },
       "readiness": {
         "score": 6,
         "note": "Full argument with references, but still close to the talk in voice and reliant on slide images. Needs converting from talk to essay.",
         "assessed": "2026-10-19",
         "assessed_hash": "7c6199ac19f35d24",
-        "stale": false
+        "stale": true
       }
     },
     {
@@ -373,15 +374,15 @@
       "talk": "jubilee-meta-protocols-against-entrenchment",
       "source": {
         "kind": "gdrive",
-        "id": "1qmakrUVIMjaPA_fdueEsyxnVrjUnYiTKtIPMmoQ4Jdk",
-        "name": "Jubilee Meta-Protocols Against Entrenchment.docx"
+        "id": "1DOGQNcRUrX7joNU2NAoGYD8vUT0sDiKdOuYcCh5B6pw",
+        "name": "Jubilee: Meta-Protocols Against Entrenchment – expanded.docx"
       },
       "readiness": {
         "score": 8,
         "note": "Tight, complete paper with tables and references. Ready for a copy edit.",
         "assessed": "2026-10-19",
         "assessed_hash": "828a43aa960ce201",
-        "stale": false
+        "stale": true
       }
     },
     {
@@ -403,7 +404,7 @@
         "note": "Now a complete essay: definition, Ostrom and Beer, a close read of Chore Wheel, Sage House outcomes, a DAO retrospective and a conclusion. Missing the title line, talk note, abstract, bio and a references list (sources are named in the text or footnoted as bare URLs). Needs a copyedit.",
         "assessed": "2026-12-20",
         "assessed_hash": "9fc6145cdaf439cf",
-        "stale": false
+        "stale": true
       }
     },
     {
@@ -427,7 +428,8 @@
         "assessed": "2026-10-19",
         "assessed_hash": "7b015c4cecd94f34",
         "stale": false
-      }
+      },
+      "dropped": true
     },
     {
       "id": "life-serving-protocols",
@@ -450,7 +452,8 @@
         "assessed": "2026-10-19",
         "assessed_hash": "2b93b33f1fea8ba2",
         "stale": false
-      }
+      },
+      "dropped": true
     },
     {
       "id": "the-nature-of-trust",
@@ -473,7 +476,8 @@
         "assessed": "2026-10-29",
         "assessed_hash": "0d95b395ec68dd8f",
         "stale": false
-      }
+      },
+      "dropped": true
     },
     {
       "id": "group-brains",
@@ -495,7 +499,8 @@
         "assessed": "2026-10-29",
         "assessed_hash": "d620e52dc25dc710",
         "stale": false
-      }
+      },
+      "dropped": true
     },
     {
       "id": "oil-uni-and-tv",
@@ -574,15 +579,15 @@
       "talk": "book-as-protocol-stack-building-a-protocolized-book-production-factory",
       "source": {
         "kind": "gdrive",
-        "id": "17DSO1zk63vaNxqwvX94TTL0NDUnAUrrk",
-        "name": "PROCEEDINGS-DRAFT-2026-10-15.pdf"
+        "id": "1JuASacTbKpVPz2tZbelmfsLb95q8UtTP",
+        "name": "books-are-og-protocols.docx"
       },
       "readiness": {
         "score": 6,
         "note": "Rough draft 1, by the author's own label: structure and tables complete, with about twenty marked fact-checks and author-only details still open. Supplied as PDF.",
         "assessed": "2026-10-19",
         "assessed_hash": "25fe934fe12ba5fd",
-        "stale": false
+        "stale": true
       }
     },
     {
@@ -609,7 +614,8 @@
         "assessed": "2026-10-19",
         "assessed_hash": "9664be5b761bc358",
         "stale": false
-      }
+      },
+      "dropped": true
     },
     {
       "id": "robots-as-protocol-citizens",
@@ -631,7 +637,7 @@
         "note": "Marked not final, but complete and well written, with notes. Mainly needs the authors' final pass.",
         "assessed": "2026-10-19",
         "assessed_hash": "d314eb4874d61b62",
-        "stale": false
+        "stale": true
       }
     },
     {
@@ -676,14 +682,33 @@
         "assessed": "2026-10-19",
         "assessed_hash": "e578810a111db621",
         "stale": false
-      }
+      },
+      "dropped": true
     }
   ],
   "versions": [
     {
+      "version": "0.7",
+      "date": "2026-12-21",
+      "file": "https://files.protocolized.io/wip/protocol-reader-vol-2/protocol-reader-vol-2-v0.7.pdf",
+      "pages": 194,
+      "added": [
+        "prime-radiant"
+      ],
+      "updated": [
+        "time-moves-down-the-stack",
+        "political-economy-of-protocols",
+        "jubilee-meta-protocols-against-entrenchment",
+        "regenerative-labor-and-new-institutions",
+        "book-as-a-protocol-stack",
+        "robots-as-protocol-citizens"
+      ],
+      "message": "Trimmed to the drafts revised since the first round, plus the editor's pieces: 14 essays and the introduction. Seven drafts not revised since October are dropped from this version and listed under Dropped. New: Prime Radiant by Aneesh Sathe, replacing Borrowing Courage from the Future. Updated: the expanded Jubilee, new versions of Time Moves Down the Stack, The Political Economy of Protocols, The Book as a Protocol Stack, Regenerative Labor and New Institutions, and Robots as Protocol Citizens."
+    },
+    {
       "version": "0.6",
       "date": "2026-12-19",
-      "file": "https://files.protocolized.io/wip/protocol-reader-vol-2/protocol-reader-vol-2-v0.6.pdf",
+      "file": null,
       "pages": 307,
       "added": [
         "attention-as-natural-law"
