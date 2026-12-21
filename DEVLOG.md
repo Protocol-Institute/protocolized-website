@@ -536,7 +536,7 @@ A build log for protocolized.io — how the magazine and resource library site w
 
 ---
 
-## Session 32: Protocol Reader v0.6–v0.8: dropped entries, rescoring, intake subfolders
+## Session 32: Protocol Reader v0.6–v0.9: dropped entries, rescoring, intake subfolders
 
 *2026-12-21*
 
@@ -551,6 +551,8 @@ A build log for protocolized.io — how the magazine and resource library site w
 - Authors sometimes upload a revision as a new file, leaving superseded drafts in the intake folder where the sync reports them as NEW. `build-manuscript.py` now lists only top-level files, so a subfolder ("Obsolete versions") can hold old drafts without deleting authors' files. Verified only with an empty subfolder so far.
 
 - Jesse Katz confirmed *Privacy in Other Words* (with Eric Alston) is ready, so its `dropped` flag was removed and v0.8 published (221 pages). The draft was unchanged since October and fails only two checklist items (talk-note line, author bios), which Venkat chose to overlook. Gap found: change detection is by text hash, so a restored draft isn't counted as new or changed; the release needs `--force` and the version's `added` list was patched by hand (`9cdf22b`). If restoring becomes common, record the previous version's dropped set so the script can report restorations itself.
+
+- *The Nature of Trust* and *Group Brains* (Kaliya Young, with Kevin Triplett on the first) restored: their authors were accidentally left off the deadline-reminder list, so they get a separate extension rather than being dropped for not revising. 276 pages; 4 drafts remain dropped. Same restore procedure as v0.8 (`--force`, `added` patched by hand).
 
 - Both Claude Drive connectors (personal Gmail account and the PI work account) report `canMoveItemWithinDrive` and `canEdit` false on every intake file, including files the PI account owns: the connector can only change files it created. Moving and renaming in Drive stays a manual step for Venkat; reading/listing still works.
 
