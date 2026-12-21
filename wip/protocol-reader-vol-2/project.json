@@ -475,8 +475,7 @@
         "assessed": "2026-10-29",
         "assessed_hash": "0d95b395ec68dd8f",
         "stale": false
-      },
-      "dropped": true
+      }
     },
     {
       "id": "group-brains",
@@ -498,8 +497,7 @@
         "assessed": "2026-10-29",
         "assessed_hash": "d620e52dc25dc710",
         "stale": false
-      },
-      "dropped": true
+      }
     },
     {
       "id": "oil-uni-and-tv",
@@ -687,9 +685,18 @@
   ],
   "versions": [
     {
+      "version": "0.9",
+      "date": "2026-12-21",
+      "file": "https://files.protocolized.io/wip/protocol-reader-vol-2/protocol-reader-vol-2-v0.9.pdf",
+      "pages": 276,
+      "added": [],
+      "updated": [],
+      "message": "Restored: The Nature of Trust by Kaliya Young and Kevin Triplett, and Group Brains by Kaliya Young. They were dropped from v0.7 by mistake, because the deadline reminders never reached the authors. Both stay as October drafts until revisions arrive."
+    },
+    {
       "version": "0.8",
       "date": "2026-12-21",
-      "file": "https://files.protocolized.io/wip/protocol-reader-vol-2/protocol-reader-vol-2-v0.8.pdf",
+      "file": null,
       "pages": 221,
       "added": [
         "privacy-in-other-words"
