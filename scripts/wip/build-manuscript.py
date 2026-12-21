@@ -115,7 +115,9 @@ def list_drive_folder(folder_id: str) -> dict[str, tuple[str, bool]]:
                                                  verify=True, timeout=None)
     out = {}
     for f, path in _get_directory_structure(gdrive_file=root, previous_path=""):
-        if f is None:
+        # Only the folder's own top level is intake; subfolders (e.g. "Obsolete
+        # versions") hold superseded drafts and are ignored.
+        if f is None or "/" in path.strip("/"):
             continue
         native = f.is_google_native()
         out[f.id] = (Path(path).name + (".docx" if native else ""), native)
