@@ -535,3 +535,23 @@ A build log for protocolized.io — how the magazine and resource library site w
 - `backfill-thumbnails.py` follows Substack's change from `offset` to cursor paging. No other script here uses `offset`.
 
 ---
+
+## Session 32: Protocol Reader v0.6 and v0.7: dropped entries, rescoring, intake subfolders
+
+*2026-12-21*
+
+**Tracks:** operations
+
+- Post-deadline release at 307 pages. Added Amber Case's *Attention as Natural Law*; new drafts of *Time Moves Down the Stack* (v2), *Regenerative Labor*, *Oil, Uni and TV*, *Illegibility* and *Continuity Infrastructure*. Readiness for the five revised drafts was reassessed by reading them, per the WIP rule that scores are never inferred from checks alone.
+
+- A `contents` entry with `"dropped": true` is skipped by `build-manuscript.py` but stays in `project.json` with its score, notes and talk link, and `wip.tsx` renders it under a **Dropped** heading ("Not in the current manuscript"); the manuscript contents list it too. Chosen over deleting entries so a dropped author's history and Drive ID survive and the draft can return by flipping one flag. The volume's TOC order is still the array order; dropped entries just don't render in it.
+
+- Trimmed to the drafts revised since the first round plus the editor's pieces: 14 essays + introduction, 194 pages. Seven drafts not revised since October were dropped. Aneesh Sathe's *Prime Radiant* replaced *Borrowing Courage from the Future* under a new id (`prime-radiant`) rather than repointing the old entry, because it is a different essay. Jubilee now uses the expanded version. The six drafts revised for v0.7 were rescored (`f1628cd`); mean readiness 6.9, six at 8+.
+
+- Authors sometimes upload a revision as a new file, leaving superseded drafts in the intake folder where the sync reports them as NEW. `build-manuscript.py` now lists only top-level files, so a subfolder ("Obsolete versions") can hold old drafts without deleting authors' files. Verified only with an empty subfolder so far.
+
+- Both Claude Drive connectors (personal Gmail account and the PI work account) report `canMoveItemWithinDrive` and `canEdit` false on every intake file, including files the PI account owns: the connector can only change files it created. Moving and renaming in Drive stays a manual step for Venkat; reading/listing still works.
+
+- Deploy Worker green for all pushes; `/wip/protocol-reader-vol-2` shows v0.7 with a working PDF link, the Dropped section with all seven drafts, and all 22 scores matching `project.json`.
+
+---

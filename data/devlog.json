@@ -1111,6 +1111,46 @@
           "html": "<code>backfill-thumbnails.py</code> follows Substack's change from <code>offset</code> to cursor paging. No other script here uses <code>offset</code>."
         }
       ]
+    },
+    {
+      "id": 31,
+      "sort_key": 32.0,
+      "label": "Session 32",
+      "title": "Protocol Reader v0.6 and v0.7: dropped entries, rescoring, intake subfolders",
+      "date": "2026-12-21",
+      "time_pt": "",
+      "tracks": [
+        "operations"
+      ],
+      "costs_usd": {},
+      "vector_counts": {},
+      "deployed": true,
+      "items": [
+        {
+          "title": "Protocol Reader v0.6 (Dec 19):",
+          "html": "Post-deadline release at 307 pages. Added Amber Case's <em>Attention as Natural Law</em>; new drafts of <em>Time Moves Down the Stack</em> (v2), <em>Regenerative Labor</em>, <em>Oil, Uni and TV</em>, <em>Illegibility</em> and <em>Continuity Infrastructure</em>. Readiness for the five revised drafts was reassessed by reading them, per the WIP rule that scores are never inferred from checks alone."
+        },
+        {
+          "title": "Dropped entries (new, <code>301048f</code>):",
+          "html": "A <code>contents</code> entry with <code>\"dropped\": true</code> is skipped by <code>build-manuscript.py</code> but stays in <code>project.json</code> with its score, notes and talk link, and <code>wip.tsx</code> renders it under a <strong>Dropped</strong> heading (\"Not in the current manuscript\"); the manuscript contents list it too. Chosen over deleting entries so a dropped author's history and Drive ID survive and the draft can return by flipping one flag. The volume's TOC order is still the array order; dropped entries just don't render in it."
+        },
+        {
+          "title": "Protocol Reader v0.7 (Dec 21):",
+          "html": "Trimmed to the drafts revised since the first round plus the editor's pieces: 14 essays + introduction, 194 pages. Seven drafts not revised since October were dropped. Aneesh Sathe's <em>Prime Radiant</em> replaced <em>Borrowing Courage from the Future</em> under a new id (<code>prime-radiant</code>) rather than repointing the old entry, because it is a different essay. Jubilee now uses the expanded version. The six drafts revised for v0.7 were rescored (<code>f1628cd</code>); mean readiness 6.9, six at 8+."
+        },
+        {
+          "title": "Intake subfolders ignored (<code>3450846</code>):",
+          "html": "Authors sometimes upload a revision as a new file, leaving superseded drafts in the intake folder where the sync reports them as NEW. <code>build-manuscript.py</code> now lists only top-level files, so a subfolder (\"Obsolete versions\") can hold old drafts without deleting authors' files. Verified only with an empty subfolder so far."
+        },
+        {
+          "title": "Drive connectors can't do the cleanup:",
+          "html": "Both Claude Drive connectors (personal Gmail account and the PI work account) report <code>canMoveItemWithinDrive</code> and <code>canEdit</code> false on every intake file, including files the PI account owns: the connector can only change files it created. Moving and renaming in Drive stays a manual step for Venkat; reading/listing still works."
+        },
+        {
+          "title": "Verified live:",
+          "html": "Deploy Worker green for all pushes; <code>/wip/protocol-reader-vol-2</code> shows v0.7 with a working PDF link, the Dropped section with all seven drafts, and all 22 scores matching <code>project.json</code>."
+        }
+      ]
     }
   ]
 }
