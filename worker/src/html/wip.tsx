@@ -63,6 +63,9 @@ export function WipIndexPage({ currentPath, projects }: { currentPath: string; p
                     {inBook(p).length} pieces · mean readiness {meanReadiness(p).toFixed(1)}/10
                     {p.versions[0] && ` · draft v${p.versions[0].version}`}
                   </p>
+                  {p.notice && (
+                    <p class="font-sans text-sm text-primary font-medium mt-1">{p.notice}</p>
+                  )}
                   {p.deadline && (
                     <p class="font-sans text-sm text-accent font-medium mt-1">
                       {p.deadline.label}: {longDate(p.deadline.date)}
@@ -89,6 +92,17 @@ function longDate(date: string): string {
   return new Date(date + "T00:00:00Z").toLocaleDateString("en-US", {
     weekday: "long", year: "numeric", month: "long", day: "numeric", timeZone: "UTC",
   });
+}
+
+function NoticeBanner({ project }: { project: WipProject }) {
+  if (!project.notice) return null;
+  return (
+    <section class="px-6 lg:px-8 pt-6" aria-label="Status">
+      <div class="max-w-wide mx-auto rounded-lg bg-primary text-white px-6 py-5">
+        <p class="font-serif text-xl md:text-2xl leading-snug">{project.notice}</p>
+      </div>
+    </section>
+  );
 }
 
 function DeadlineBanner({ project }: { project: WipProject }) {
@@ -279,6 +293,7 @@ export function WipProjectPage({ currentPath, project }: { currentPath: string; 
         </div>
       </div>
 
+      <NoticeBanner project={project} />
       <DeadlineBanner project={project} />
 
       <article class="px-6 lg:px-8 py-10">
@@ -418,6 +433,7 @@ export function WipProjectPage({ currentPath, project }: { currentPath: string; 
 export function checklistMarkdown(project: WipProject): string {
   const items = project.checklist ?? [];
   const out: string[] = [`# Checklist for the next draft: ${project.title}`, ""];
+  if (project.notice) out.push(`**${project.notice}**`, "");
   if (project.deadline) {
     out.push(`**${project.deadline.label}:** ${longDate(project.deadline.date)}`, "", project.deadline.detail, "");
   }
@@ -457,6 +473,7 @@ export function WipChecklistPage({ project, currentPath }: { project: WipProject
           </nav>
         </div>
       </div>
+      <NoticeBanner project={project} />
       <DeadlineBanner project={project} />
       <div class="px-6 lg:px-8 py-10">
         <div class="max-w-wide mx-auto">

@@ -12,11 +12,7 @@
     "kind": "gdrive-folder",
     "id": "1pMT0S1aB6Vm5WEX0J4g7ljPMitC-1Mwr"
   },
-  "deadline": {
-    "date": "2026-12-20",
-    "label": "Editing-ready drafts due",
-    "detail": "Every essay's next draft should pass the checklist, so that the next version of the manuscript has consistent formatting and no placeholder elements. Revision and editing start from that version."
-  },
+  "notice": "The Proceedings volume is now undergoing final editing. Included authors will hear from Venkatesh Rao and Jenna Dixon in January 2027 with next steps.",
   "checklist": [
     {
       "id": "title",

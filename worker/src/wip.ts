@@ -76,6 +76,8 @@ export interface WipProject {
   cover?: string;
   readiness_scale: Record<string, string>;
   deadline?: { date: string; label: string; detail: string };
+  /** A status message shown in place of the deadline (e.g. once drafts are closed). */
+  notice?: string;
   checklist?: WipChecklistItem[];
   checks?: WipChecks;
   parts: { id: string; title: string }[];

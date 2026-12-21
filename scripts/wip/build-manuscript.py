@@ -525,6 +525,8 @@ def main() -> None:
         dl = project.get("deadline")
         deadline_box = ""
         checklist_page = ""
+        if project.get("notice"):
+            deadline_box = f"<div class='draftbox deadline'>{esc(project['notice'])}</div>"
         if dl:
             when = dt.date.fromisoformat(dl["date"]).strftime("%A, %B %-d, %Y")
             deadline_box = (f"<div class='draftbox deadline'>{esc(dl['label'])}<br><b>{when}</b><br>"
