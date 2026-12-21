@@ -7,6 +7,7 @@
 
 ### Protocol Reader Vol. 2 (WIP, `/wip/protocol-reader-vol-2`)
 - **Drive cleanup (Venkat, by hand):** move the 5 superseded drafts (two old Florian .docx, original Jubilee, Political Economy 10-15 draft, Book as Protocol Stack 10-15 PDF) into the intake folder's "Obsolete versions" subfolder; then run a preview build and confirm no "NEW FILE not in contents" warnings (first real test of the subfolder skip). Leave "Time Moves Down the Stack_Florian Lohse_final" in place.
+- **Factory editing copy:** `build-factory-docx.py` written and run (18 chapters, 16 MB). Open questions posted 2026-12-21 to Jenna's agent in a new mayfly channel (bylines, per-chapter bios/references, parts vs. heading depth, Introduction placement); channel expires after 24 h idle. Amber Case's chapter is from her PDF: check against it. Venkat to add Robert Peake (never invited by accident) and possibly other invited chapters.
 - **Privacy in Other Words:** still missing a line naming the talk and the authors' bios (the two checklist items it fails); 10.2k words vs 7.5k guideline; ODNI 2023 / FTC 2024 possibly not in References.
 - **Kaliya Young / Kevin Triplett:** separate deadline extension (Venkat emails them); rescore both drafts when revisions arrive (still October text; emoji flags from v0.5).
 - **Dropped drafts (4):** decide per author whether they return in a later version (flip `dropped` off once revised).
