@@ -4,14 +4,21 @@ type: talk
 authors:
   - name: "Ruthvik Peddawandla"
 date: 2026-09-25
-description: "Continuity is related to memory, but it is something else: a substantial relationship between the past and present of some thing, greater than its persistence or its identity. A rite can persist in texts long after anyone performs it. It is continued only when it is taken up again and its significance to the present is renewed. Continuity in this sense is never simply given. It has to be instituted, against a natural drift towards fragmentation. This is most explicit where there has been a temporal break: in the revival of a language, a culture or a national identity, where a present must…"
+description: "Ruthvik Peddawandla distinguishes continuity from mere persistence or identity, defining it as an actively instituted relation between past and present—illustrated by the Luba Lukasa board and national/linguistic revivals—that requires both external memory-objects (texts, artifacts) and 'protocols' (recitation, commentary, teaching) to sustain it. He extends this framework to personal intellectual projects, arguing that historical practices like the commonplace book and hypomnemata have been privatized and poorly adapted to digital environments, and presents his tool Pond as an attempt to rebuild continuity infrastructure by surfacing connections between present work and one's archived media."
 tags:
-  - symposium-2026
+  - commonplace-book-hypomnemata
+  - continuity-vs-persistenceidentity
+  - external-forms-vs-protocols-of-engagement
+  - living-memory-and-the-lukasa-board
+  - memory
+  - pond-as-personal-continuity-infrastructure
   - protocols
+  - symposium-2026
+  - technology
 audience:
   - researcher
+  - academic
 featured: false
-file: "https://files.protocolized.io/symposium-2026/continuity-infrastructure-1-1qmQfR.pdf"
 url: "https://www.youtube.com/watch?v=U0lCa2LqKwQ"
 thumbnail: "https://files.protocolized.io/covers/yt-U0lCa2LqKwQ.jpg"
 ---

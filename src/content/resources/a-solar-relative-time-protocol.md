@@ -5,12 +5,20 @@ authors:
   - name: "Norm O'Hagan"
   - name: "Yatú Espinosa"
 date: 2026-09-25
-description: "Norm O'Hagan and Yatú Espinosa of Paragonday Systems present Horizon Time, a solar-relative time protocol that replaces AM/PM with phase labels (tilset, pastrise, tilrise, pastset) measured from sunrise to sunrise, framing UTC as 'industrial time' built for 19th-century train coordination rather than human circadian experience. They introduce supporting concepts like parazones (location-based time bands), sun dips (for polar edge cases), and prototypes including e-ink devices, Google Calendar translation tools, and a proposed bell tower, arguing the system restores environmental context and…"
+description: "Norm O'Hagan and Yatú Espinosa of Paragonday Systems present Horizon Time, a solar-relative time protocol that replaces AM/PM with phase labels (tilset, pastrise, tilrise, pastset) measured from sunrise to sunrise, framing UTC as 'industrial time' built for 19th-century train coordination rather than human circadian experience. They introduce supporting concepts like parazones (location-based time bands), sun dips (for polar edge cases), and prototypes including e-ink devices, Google Calendar translation tools, and a proposed bell tower, arguing the system restores environmental context and chrono-health that clock time abstracts away."
 tags:
-  - symposium-2026
+  - chrono-health
+  - fiction
+  - horizon-time
+  - industrial-time-vs-solar-relative-time
+  - parazone
   - protocols
+  - symposium-2026
+  - technology
+  - tilsetpastrisetilrisepastset-phase-vocabulary
 audience:
   - researcher
+  - academic
 featured: false
 url: "https://www.youtube.com/watch?v=0TA4gSm6olo"
 thumbnail: "https://files.protocolized.io/covers/yt-0TA4gSm6olo.jpg"
