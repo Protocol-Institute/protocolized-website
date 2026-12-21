@@ -1120,8 +1120,9 @@
       "date": "2026-12-21",
       "time_pt": "",
       "tracks": [
-        "operations",
-        "framework"
+        "c3po-integration",
+        "framework",
+        "operations"
       ],
       "costs_usd": {},
       "vector_counts": {},
@@ -1166,6 +1167,10 @@
         {
           "title": "Drive connectors can't do the cleanup:",
           "html": "Both Claude Drive connectors (personal Gmail account and the PI work account) report <code>canMoveItemWithinDrive</code> and <code>canEdit</code> false on every intake file, including files the PI account owns: the connector can only change files it created. Moving and renaming in Drive stays a manual step for Venkat; reading/listing still works."
+        },
+        {
+          "title": "Last two Symposium recordings:",
+          "html": "Run from here at Venkat's go-ahead, through c3po's chain: <code>sync_symposium_videos.py</code> (45/45 matched, 2 new embedded) → <code>archive_symposium.py</code> (without <code>--website</code>: the .org repo had another session's work in progress, so its archive link file still lacks the new page) → <code>sync-symposium-archive.py</code>. Ruthvik's slides page <code>continuity-infrastructure</code> was upgraded in place to a talk page (same URL), and <code>a-solar-relative-time-protocol</code> was added (<code>d74cb90</code>); the retrospective's two stubs were revised against the recordings (c3po <code>b4457169</code>). <strong>Decision (Venkat):</strong> decks that leave the Drive stay published unless their author asks for withdrawal (seven so far)."
         },
         {
           "title": "Verified live:",

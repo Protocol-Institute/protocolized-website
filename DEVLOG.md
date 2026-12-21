@@ -540,7 +540,7 @@ A build log for protocolized.io — how the magazine and resource library site w
 
 *2026-12-21*
 
-**Tracks:** operations, framework
+**Tracks:** c3po-integration, framework, operations
 
 - Post-deadline release at 307 pages. Added Amber Case's *Attention as Natural Law*; new drafts of *Time Moves Down the Stack* (v2), *Regenerative Labor*, *Oil, Uni and TV*, *Illegibility* and *Continuity Infrastructure*. Readiness for the five revised drafts was reassessed by reading them, per the WIP rule that scores are never inferred from checks alone.
 
@@ -561,6 +561,8 @@ A build log for protocolized.io — how the magazine and resource library site w
 - **No parts, single level** (Venkat): parts would push chapters to Heading 2 and leave one sub-head level. **The edited Google Doc is now the master**: the script is not re-run over it; later versions start from Venkat's download, and new or revised chapters (Robert Peake, who was never invited by mistake; Young/Triplett revisions) are converted separately and spliced in. Open questions on bylines, per-chapter bios/references and the Introduction were posted to Jenna's agent in a mayfly channel (chats expire after 24 h idle; the November link stored in newnature had expired). The mayfly CLI client was not run: it is downloaded code; posting went through the browser view instead.
 
 - Both Claude Drive connectors (personal Gmail account and the PI work account) report `canMoveItemWithinDrive` and `canEdit` false on every intake file, including files the PI account owns: the connector can only change files it created. Moving and renaming in Drive stays a manual step for Venkat; reading/listing still works.
+
+- Run from here at Venkat's go-ahead, through c3po's chain: `sync_symposium_videos.py` (45/45 matched, 2 new embedded) → `archive_symposium.py` (without `--website`: the .org repo had another session's work in progress, so its archive link file still lacks the new page) → `sync-symposium-archive.py`. Ruthvik's slides page `continuity-infrastructure` was upgraded in place to a talk page (same URL), and `a-solar-relative-time-protocol` was added (`d74cb90`); the retrospective's two stubs were revised against the recordings (c3po `b4457169`). **Decision (Venkat):** decks that leave the Drive stay published unless their author asks for withdrawal (seven so far).
 
 - Deploy Worker green for all pushes; `/wip/protocol-reader-vol-2` shows v0.7 with a working PDF link, the Dropped section with all seven drafts, and all 22 scores matching `project.json`.
 
