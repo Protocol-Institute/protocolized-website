@@ -1116,7 +1116,7 @@
       "id": 31,
       "sort_key": 32.0,
       "label": "Session 32",
-      "title": "Protocol Reader v0.6 and v0.7: dropped entries, rescoring, intake subfolders",
+      "title": "Protocol Reader v0.6–v0.8: dropped entries, rescoring, intake subfolders",
       "date": "2026-12-21",
       "time_pt": "",
       "tracks": [
@@ -1141,6 +1141,10 @@
         {
           "title": "Intake subfolders ignored (<code>3450846</code>):",
           "html": "Authors sometimes upload a revision as a new file, leaving superseded drafts in the intake folder where the sync reports them as NEW. <code>build-manuscript.py</code> now lists only top-level files, so a subfolder (\"Obsolete versions\") can hold old drafts without deleting authors' files. Verified only with an empty subfolder so far."
+        },
+        {
+          "title": "Protocol Reader v0.8 (Dec 21): restoring a dropped entry:",
+          "html": "Jesse Katz confirmed <em>Privacy in Other Words</em> (with Eric Alston) is ready, so its <code>dropped</code> flag was removed and v0.8 published (221 pages). The draft was unchanged since October and fails only two checklist items (talk-note line, author bios), which Venkat chose to overlook. Gap found: change detection is by text hash, so a restored draft isn't counted as new or changed; the release needs <code>--force</code> and the version's <code>added</code> list was patched by hand (<code>9cdf22b</code>). If restoring becomes common, record the previous version's dropped set so the script can report restorations itself."
         },
         {
           "title": "Drive connectors can't do the cleanup:",
