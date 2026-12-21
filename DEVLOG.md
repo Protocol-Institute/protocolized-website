@@ -536,11 +536,11 @@ A build log for protocolized.io — how the magazine and resource library site w
 
 ---
 
-## Session 32: Protocol Reader v0.6–v0.9: dropped entries, rescoring, intake subfolders
+## Session 32: Protocol Reader v0.6–v0.9, final-editing notice, and a factory editing copy
 
 *2026-12-21*
 
-**Tracks:** operations
+**Tracks:** operations, framework
 
 - Post-deadline release at 307 pages. Added Amber Case's *Attention as Natural Law*; new drafts of *Time Moves Down the Stack* (v2), *Regenerative Labor*, *Oil, Uni and TV*, *Illegibility* and *Continuity Infrastructure*. Readiness for the five revised drafts was reassessed by reading them, per the WIP rule that scores are never inferred from checks alone.
 
@@ -553,6 +553,12 @@ A build log for protocolized.io — how the magazine and resource library site w
 - Jesse Katz confirmed *Privacy in Other Words* (with Eric Alston) is ready, so its `dropped` flag was removed and v0.8 published (221 pages). The draft was unchanged since October and fails only two checklist items (talk-note line, author bios), which Venkat chose to overlook. Gap found: change detection is by text hash, so a restored draft isn't counted as new or changed; the release needs `--force` and the version's `added` list was patched by hand (`9cdf22b`). If restoring becomes common, record the previous version's dropped set so the script can report restorations itself.
 
 - *The Nature of Trust* and *Group Brains* (Kaliya Young, with Kevin Triplett on the first) restored: their authors were accidentally left off the deadline-reminder list, so they get a separate extension rather than being dropped for not revising. 276 pages; 4 drafts remain dropped. Same restore procedure as v0.8 (`--force`, `added` patched by hand).
+
+- With drafts closed, `project.json` gained a `notice` string that replaces the deadline banner on the project page, the checklist page, `checklist.md`, the `/wip` card and (next build) the manuscript title page: "now undergoing final editing… January 2027". The checklist links moved to a plain line under the notice, so the per-essay checklist results and downloads are unchanged. `deadline` still works; a project can carry either.
+
+- Final editing moves to a Google Doc that will go to Jenna Dixon's [jdbb] studio factory. The factory's contract (github.com/djinna/jdbbs-manifest, pinned at `035d6b7`; studio.jdbb.net/help/send-your-manuscript.md) reads only paragraph style names. The script assembles the included entries from the synced drafts into one .docx via the pandoc AST: chapter = Heading 1 + authors in Subtitle; the draft's own title/byline lines dropped (a line is a byline only if little but the author names is left, so talk notes survive); headings re-levelled under the chapter, max Heading 3; bold standard section names promoted to sub-heads; quotes/epigraphs/code/scene breaks written as the factory's `[[markers]]`, because Google Docs keeps only Normal/Title/Subtitle/Heading styles. Markers are emitted as raw OOXML runs because the factory's own `factory-docx.lua` treats `[[…]]` as wiki-links and drops a paragraph that is only a marker. Images capped at 2400 px and heavy ones re-encoded (52.6 → 16 MB, under the factory's 50 MB). A final pass makes the look plain (Letter, Arial, no colors): it's a working copy, and the factory ignores fonts. The authors' words are never changed; every change is logged. The output stays in gitignored `build/` (public repo).
+
+- **No parts, single level** (Venkat): parts would push chapters to Heading 2 and leave one sub-head level. **The edited Google Doc is now the master**: the script is not re-run over it; later versions start from Venkat's download, and new or revised chapters (Robert Peake, who was never invited by mistake; Young/Triplett revisions) are converted separately and spliced in. Open questions on bylines, per-chapter bios/references and the Introduction were posted to Jenna's agent in a mayfly channel (chats expire after 24 h idle; the November link stored in newnature had expired). The mayfly CLI client was not run: it is downloaded code; posting went through the browser view instead.
 
 - Both Claude Drive connectors (personal Gmail account and the PI work account) report `canMoveItemWithinDrive` and `canEdit` false on every intake file, including files the PI account owns: the connector can only change files it created. Moving and renaming in Drive stays a manual step for Venkat; reading/listing still works.
 

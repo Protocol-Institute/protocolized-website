@@ -1116,11 +1116,12 @@
       "id": 31,
       "sort_key": 32.0,
       "label": "Session 32",
-      "title": "Protocol Reader v0.6–v0.9: dropped entries, rescoring, intake subfolders",
+      "title": "Protocol Reader v0.6–v0.9, final-editing notice, and a factory editing copy",
       "date": "2026-12-21",
       "time_pt": "",
       "tracks": [
-        "operations"
+        "operations",
+        "framework"
       ],
       "costs_usd": {},
       "vector_counts": {},
@@ -1149,6 +1150,18 @@
         {
           "title": "Protocol Reader v0.9 (Dec 21):",
           "html": "<em>The Nature of Trust</em> and <em>Group Brains</em> (Kaliya Young, with Kevin Triplett on the first) restored: their authors were accidentally left off the deadline-reminder list, so they get a separate extension rather than being dropped for not revising. 276 pages; 4 drafts remain dropped. Same restore procedure as v0.8 (<code>--force</code>, <code>added</code> patched by hand)."
+        },
+        {
+          "title": "Deadline → status notice:",
+          "html": "With drafts closed, <code>project.json</code> gained a <code>notice</code> string that replaces the deadline banner on the project page, the checklist page, <code>checklist.md</code>, the <code>/wip</code> card and (next build) the manuscript title page: \"now undergoing final editing… January 2027\". The checklist links moved to a plain line under the notice, so the per-essay checklist results and downloads are unchanged. <code>deadline</code> still works; a project can carry either."
+        },
+        {
+          "title": "Factory editing copy (<code>scripts/wip/build-factory-docx.py</code>):",
+          "html": "Final editing moves to a Google Doc that will go to Jenna Dixon's [jdbb] studio factory. The factory's contract (github.com/djinna/jdbbs-manifest, pinned at <code>035d6b7</code>; studio.jdbb.net/help/send-your-manuscript.md) reads only paragraph style names. The script assembles the included entries from the synced drafts into one .docx via the pandoc AST: chapter = Heading 1 + authors in Subtitle; the draft's own title/byline lines dropped (a line is a byline only if little but the author names is left, so talk notes survive); headings re-levelled under the chapter, max Heading 3; bold standard section names promoted to sub-heads; quotes/epigraphs/code/scene breaks written as the factory's <code>[[markers]]</code>, because Google Docs keeps only Normal/Title/Subtitle/Heading styles. Markers are emitted as raw OOXML runs because the factory's own <code>factory-docx.lua</code> treats <code>[[…]]</code> as wiki-links and drops a paragraph that is only a marker. Images capped at 2400 px and heavy ones re-encoded (52.6 → 16 MB, under the factory's 50 MB). A final pass makes the look plain (Letter, Arial, no colors): it's a working copy, and the factory ignores fonts. The authors' words are never changed; every change is logged. The output stays in gitignored <code>build/</code> (public repo)."
+        },
+        {
+          "title": "Decisions that lock direction:",
+          "html": "<strong>No parts, single level</strong> (Venkat): parts would push chapters to Heading 2 and leave one sub-head level. <strong>The edited Google Doc is now the master</strong>: the script is not re-run over it; later versions start from Venkat's download, and new or revised chapters (Robert Peake, who was never invited by mistake; Young/Triplett revisions) are converted separately and spliced in. Open questions on bylines, per-chapter bios/references and the Introduction were posted to Jenna's agent in a mayfly channel (chats expire after 24 h idle; the November link stored in newnature had expired). The mayfly CLI client was not run: it is downloaded code; posting went through the browser view instead."
         },
         {
           "title": "Drive connectors can't do the cleanup:",
