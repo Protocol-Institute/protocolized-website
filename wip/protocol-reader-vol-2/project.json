@@ -428,8 +428,7 @@
         "assessed": "2026-10-19",
         "assessed_hash": "7b015c4cecd94f34",
         "stale": false
-      },
-      "dropped": true
+      }
     },
     {
       "id": "life-serving-protocols",
@@ -688,9 +687,18 @@
   ],
   "versions": [
     {
+      "version": "0.8",
+      "date": "2026-12-21",
+      "file": "https://files.protocolized.io/wip/protocol-reader-vol-2/protocol-reader-vol-2-v0.8.pdf",
+      "pages": 221,
+      "added": [],
+      "updated": [],
+      "message": "Restored: Privacy in Other Words by Jesse Katz and Eric Alston, which the authors have confirmed is ready. It was dropped from v0.7 only because it hadn't changed since October."
+    },
+    {
       "version": "0.7",
       "date": "2026-12-21",
-      "file": "https://files.protocolized.io/wip/protocol-reader-vol-2/protocol-reader-vol-2-v0.7.pdf",
+      "file": null,
       "pages": 194,
       "added": [
         "prime-radiant"
