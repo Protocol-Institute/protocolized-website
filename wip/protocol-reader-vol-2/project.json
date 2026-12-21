@@ -268,10 +268,10 @@
       },
       "readiness": {
         "score": 9,
-        "note": "Full read of v2: polished and complete, with abstract, bio, references, licensing and AI notes, and all 14 figures captioned. Left to do: mention Figures 1–6 in the text, put the AI note in the standard form, and add page numbers to the direct quotations.",
-        "assessed": "2026-12-20",
-        "assessed_hash": "a1bf085b44194b37",
-        "stale": true
+        "note": "Final version: figure mentions and page-cited quotations added, so it is polished and complete. Left: the AI note in the standard form. (The checker misses the “fig.5” mention because of the missing space.)",
+        "assessed": "2026-12-21",
+        "assessed_hash": "2bbbe035240a1237",
+        "stale": false
       }
     },
     {
@@ -356,11 +356,11 @@
         "name": "Dec 20 - Political Economy of Protocols - Van Epps.docx"
       },
       "readiness": {
-        "score": 6,
-        "note": "Full argument with references, but still close to the talk in voice and reliant on slide images. Needs converting from talk to essay.",
-        "assessed": "2026-10-19",
-        "assessed_hash": "7c6199ac19f35d24",
-        "stale": true
+        "score": 7,
+        "note": "Rewritten from the talk into an essay: Lessig's four forces recast as a field, case studies of CHI, Chromium, ICANN, Linux and Ethereum, atomic questions and full references. Still has the “Draft article” label, slide-like images with no “Figure N.” captions or licenses, and no bio; some talk phrasing remains.",
+        "assessed": "2026-12-21",
+        "assessed_hash": "fea386977f743c0c",
+        "stale": false
       }
     },
     {
@@ -378,11 +378,11 @@
         "name": "Jubilee: Meta-Protocols Against Entrenchment – expanded.docx"
       },
       "readiness": {
-        "score": 8,
-        "note": "Tight, complete paper with tables and references. Ready for a copy edit.",
-        "assessed": "2026-10-19",
-        "assessed_hash": "828a43aa960ce201",
-        "stale": true
+        "score": 7,
+        "note": "Expanded version (~7,600 words): a more ambitious paper, adding entrenchment theory, forgiveness as a protocol operation, computing analogies and a six-principle conclusion, with a longer reading list. Needs the title line restored, sections set as Heading 2, a bio, the AI note in standard form, a trim, and its three end figures moved into the text or cut.",
+        "assessed": "2026-12-21",
+        "assessed_hash": "1c5575397ccfa1cf",
+        "stale": false
       }
     },
     {
@@ -400,11 +400,11 @@
         "name": "Regenerative Labor and New Institutions.docx"
       },
       "readiness": {
-        "score": 7,
-        "note": "Now a complete essay: definition, Ostrom and Beer, a close read of Chore Wheel, Sage House outcomes, a DAO retrospective and a conclusion. Missing the title line, talk note, abstract, bio and a references list (sources are named in the text or footnoted as bare URLs). Needs a copyedit.",
-        "assessed": "2026-12-20",
-        "assessed_hash": "9fc6145cdaf439cf",
-        "stale": true
+        "score": 8,
+        "note": "Now has title, talk note, abstract, bio, author-date citations, a new section answering the recruitment confound, and an AI note. Ready for a copy edit; the reference list is headed “Citations”, which is why the checker misses it.",
+        "assessed": "2026-12-21",
+        "assessed_hash": "24da886218df86de",
+        "stale": false
       }
     },
     {
@@ -583,11 +583,11 @@
         "name": "books-are-og-protocols.docx"
       },
       "readiness": {
-        "score": 6,
-        "note": "Rough draft 1, by the author's own label: structure and tables complete, with about twenty marked fact-checks and author-only details still open. Supplied as PDF.",
-        "assessed": "2026-10-19",
-        "assessed_hash": "25fe934fe12ba5fd",
-        "stale": true
+        "score": 8,
+        "note": "Rewritten and now supplied as .docx: a polished, heavily documented essay climbing the atoms → institutions → code ladder from a 1901 notice to the book factory, with abstract, bio and AI note. Needs a title line and byline at the top, the talk named, sections at Heading 2, and a decision on footnotes versus the volume's author-date style.",
+        "assessed": "2026-12-21",
+        "assessed_hash": "0e9d3d815c4d8e87",
+        "stale": false
       }
     },
     {
@@ -634,10 +634,10 @@
       },
       "readiness": {
         "score": 7,
-        "note": "Marked not final, but complete and well written, with notes. Mainly needs the authors' final pass.",
-        "assessed": "2026-10-19",
-        "assessed_hash": "d314eb4874d61b62",
-        "stale": true
+        "note": "Cut to ~2,200 words and much clearer: Stark's drone story, the Devcon demo, walled garden vs. soup, the five citizen questions and the YakRobot stack. The closing sections drift into generic promotional prose, with typos (“Russel”, “multi-planetanally”). Needs an abstract, talk note, bio, figure caption and license.",
+        "assessed": "2026-12-21",
+        "assessed_hash": "390b7dfe57629ad1",
+        "stale": false
       }
     },
     {
