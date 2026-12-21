@@ -100,6 +100,13 @@ function NoticeBanner({ project }: { project: WipProject }) {
     <section class="px-6 lg:px-8 pt-6" aria-label="Status">
       <div class="max-w-wide mx-auto rounded-lg bg-primary text-white px-6 py-5">
         <p class="font-serif text-xl md:text-2xl leading-snug">{project.notice}</p>
+        {project.checklist && (
+          <p class="mt-2 font-sans text-sm font-medium">
+            <a href={`/wip/${project.slug}/checklist`} class="underline underline-offset-2">Read the checklist →</a>
+            <span class="mx-2 text-white/60" aria-hidden="true">·</span>
+            <a href={`/wip/${project.slug}/checklist.md`} download class="underline underline-offset-2">Download (.md)</a>
+          </p>
+        )}
       </div>
     </section>
   );
