@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>org.protocol-institute.matrix-monitor</string>
+
+    <key>ProgramArguments</key>
+    <array>
+        <string>/opt/homebrew/bin/python3</string>
+        <string>/Users/Venkat/Dropbox/Code/protocol-institute/protocolized-website/scripts/matrix/monitor.py</string>
+    </array>
+
+    <key>WorkingDirectory</key>
+    <string>/Users/Venkat/Dropbox/Code/protocol-institute/protocolized-website</string>
+
+    <!-- 09:00 and 17:00 daily. If the Mac is asleep, launchd runs a missed check once on wake. -->
+    <key>StartCalendarInterval</key>
+    <array>
+        <dict><key>Hour</key><integer>9</integer><key>Minute</key><integer>0</integer></dict>
+        <dict><key>Hour</key><integer>17</integer><key>Minute</key><integer>0</integer></dict>
+    </array>
+
+    <key>StandardOutPath</key>
+    <string>/Users/Venkat/Library/Logs/matrix-monitor.log</string>
+    <key>StandardErrorPath</key>
+    <string>/Users/Venkat/Library/Logs/matrix-monitor.log</string>
+
+    <key>RunAtLoad</key>
+    <false/>
+</dict>
+</plist>

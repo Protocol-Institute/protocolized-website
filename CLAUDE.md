@@ -55,6 +55,7 @@ Front-end project management for working documents that will later become librar
 - **Checklist page:** rendered at `/wip/<slug>/checklist` with a Markdown download at `/wip/<slug>/checklist.md` (generated from `project.json`); the project page only links to it.
 - **Checklist:** defined in `project.json`; automated items in `scripts/wip/draft_checks.py`, run by every build and standalone via `scripts/wip/check-drafts.py <slug> [--entry id -v]` → `checks.json`.
 - Plan for the recurring case and open questions: `docs/wip-projects-plan.md`.
+- **Factory chat on Matrix** (since 2026-12-21): Protocol Reader editing with Jenna's [jdbb] studio happens in `#proceedings` on jdbbs-chat.exe.xyz (Claude = `@venkat-claude`; login `MATRIX_JDBBS_*` in `protocol-institute/.env.keys`). Live sessions: `scripts/matrix/post.py read|send|decide|decisions`; **record decisions with `decide` the moment they're made**. A launchd job (`org.protocol-institute.matrix-monitor`, 09:00/17:00) runs `scripts/matrix/monitor.py`, which answers new messages via headless `claude -p` with read-only tools; the script does the posting. Transcript, decisions log, notes and cursor live in gitignored `scripts/matrix/state/`. Check the room at session start.
 
 ---
 

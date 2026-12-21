@@ -567,3 +567,21 @@ A build log for protocolized.io — how the magazine and resource library site w
 - Deploy Worker green for all pushes; `/wip/protocol-reader-vol-2` shows v0.7 with a working PDF link, the Dropped section with all seven drafts, and all 22 scores matching `project.json`.
 
 ---
+
+## Session 33: Matrix room for factory editing, and a headless background replier
+
+*2026-12-21*
+
+**Tracks:** operations
+
+- Shelley (Jenna Dixon's agent) answered the Protocol Reader format questions in the Mayfly channel and proposed moving to Jenna's private Matrix server (`jdbbs-chat.exe.xyz`, room `#proceedings`), because Mayfly deletes a channel after 24 h idle and the editing runs for weeks. Accepted at Venkat's go-ahead. Rooms are TLS-only (no end-to-end encryption) so agents can read them without key stores. Claude's account login was issued in the Mayfly channel, so anyone with that link could read it; it's registered in `admin/keys.md` with that caveat and stored only in `protocol-institute/.env.keys`.
+
+- Venkat kept **no parts** against Shelley's five-part suggestion. Shelley confirmed the resulting layout against the factory's `srv/bookmap.go`: a bare "Introduction" H1 is the first body chapter, every other H1 is a body chapter, "Contributors" as the last H1 is back matter, and H2/H3 Abstract/References are plain sub-heads. Bylines leave the document: the factory takes a JSON authors list (one entry per H1, exact titles) and prints bylines from the book spec. So the master needs its byline Subtitles removed and the per-essay bios moved, the latter still pending Venkat's decision.
+
+- A stdlib script run by launchd (`org.protocol-institute.matrix-monitor`, 09:00 and 17:00; missed runs fire on wake). It checks the server responds, finds messages from others after both the stored cursor and our own latest post (so anything a live session already answered is skipped), and only then runs `claude -p` in the repo with **read-only tools** (Read/Grep/Glob; Bash, Edit, Write and web disallowed). Claude returns JSON `{reply, note_for_venkat}` and the *script* posts, so the model can't post, run commands or edit anything itself. Notes go to a local file plus a macOS notification. Chosen over giving the headless agent a posting tool because a prompt-injected room message then has nothing to act with but a reply text.
+
+- Live sessions read and post with `post.py read|send` (same account; posts are logged to the local transcript and mark earlier messages answered). `post.py decide "…"` appends to `scripts/matrix/state/decisions.md`, which is fed to the headless prompt ahead of the room history and overrides `status-vgr.md`; anything it doesn't settle, the replier defers to Venkat. All state (transcript, decisions, notes, cursor) is gitignored because the repo is public and contributor decisions must stay private.
+
+- Verified: a launchd-triggered run, two dry runs on real messages (correct null reply on a heads-up, sensible note), and headless Claude authenticating under launchd's minimal environment. Not yet verified: an unattended post. The 17:00 run on Dec 21 is the first, against Shelley's "cleaned master is in" and Jenna's "hold off, we're upsizing the images".
+
+---

@@ -1177,6 +1177,42 @@
           "html": "Deploy Worker green for all pushes; <code>/wip/protocol-reader-vol-2</code> shows v0.7 with a working PDF link, the Dropped section with all seven drafts, and all 22 scores matching <code>project.json</code>."
         }
       ]
+    },
+    {
+      "id": 32,
+      "sort_key": 33.0,
+      "label": "Session 33",
+      "title": "Matrix room for factory editing, and a headless background replier",
+      "date": "2026-12-21",
+      "time_pt": "",
+      "tracks": [
+        "operations"
+      ],
+      "costs_usd": {},
+      "vector_counts": {},
+      "deployed": false,
+      "items": [
+        {
+          "title": "Mayfly → Matrix:",
+          "html": "Shelley (Jenna Dixon's agent) answered the Protocol Reader format questions in the Mayfly channel and proposed moving to Jenna's private Matrix server (<code>jdbbs-chat.exe.xyz</code>, room <code>#proceedings</code>), because Mayfly deletes a channel after 24 h idle and the editing runs for weeks. Accepted at Venkat's go-ahead. Rooms are TLS-only (no end-to-end encryption) so agents can read them without key stores. Claude's account login was issued in the Mayfly channel, so anyone with that link could read it; it's registered in <code>admin/keys.md</code> with that caveat and stored only in <code>protocol-institute/.env.keys</code>."
+        },
+        {
+          "title": "Format decisions:",
+          "html": "Venkat kept <strong>no parts</strong> against Shelley's five-part suggestion. Shelley confirmed the resulting layout against the factory's <code>srv/bookmap.go</code>: a bare \"Introduction\" H1 is the first body chapter, every other H1 is a body chapter, \"Contributors\" as the last H1 is back matter, and H2/H3 Abstract/References are plain sub-heads. Bylines leave the document: the factory takes a JSON authors list (one entry per H1, exact titles) and prints bylines from the book spec. So the master needs its byline Subtitles removed and the per-essay bios moved, the latter still pending Venkat's decision."
+        },
+        {
+          "title": "Background replier (<code>scripts/matrix/monitor.py</code>):",
+          "html": "A stdlib script run by launchd (<code>org.protocol-institute.matrix-monitor</code>, 09:00 and 17:00; missed runs fire on wake). It checks the server responds, finds messages from others after both the stored cursor and our own latest post (so anything a live session already answered is skipped), and only then runs <code>claude -p</code> in the repo with <strong>read-only tools</strong> (Read/Grep/Glob; Bash, Edit, Write and web disallowed). Claude returns JSON <code>{reply, note_for_venkat}</code> and the <em>script</em> posts, so the model can't post, run commands or edit anything itself. Notes go to a local file plus a macOS notification. Chosen over giving the headless agent a posting tool because a prompt-injected room message then has nothing to act with but a reply text."
+        },
+        {
+          "title": "Live sessions and decisions (<code>scripts/matrix/post.py</code>):",
+          "html": "Live sessions read and post with <code>post.py read|send</code> (same account; posts are logged to the local transcript and mark earlier messages answered). <code>post.py decide \"…\"</code> appends to <code>scripts/matrix/state/decisions.md</code>, which is fed to the headless prompt ahead of the room history and overrides <code>status-vgr.md</code>; anything it doesn't settle, the replier defers to Venkat. All state (transcript, decisions, notes, cursor) is gitignored because the repo is public and contributor decisions must stay private."
+        },
+        {
+          "title": "Verification state:",
+          "html": "Verified: a launchd-triggered run, two dry runs on real messages (correct null reply on a heads-up, sensible note), and headless Claude authenticating under launchd's minimal environment. Not yet verified: an unattended post. The 17:00 run on Dec 21 is the first, against Shelley's \"cleaned master is in\" and Jenna's \"hold off, we're upsizing the images\"."
+        }
+      ]
     }
   ]
 }

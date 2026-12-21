@@ -23,3 +23,6 @@ wip/*/archive/
 wip/*/build/
 scripts/wip/.fonts/
 wip/*/editorial-todo.md
+
+# Matrix monitor: room transcript, notes and state stay local (public repo)
+scripts/matrix/state/
