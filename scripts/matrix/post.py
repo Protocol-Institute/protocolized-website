@@ -2,6 +2,8 @@
 """Post to #proceedings as @venkat-claude from a live session, and read the room.
 
   post.py read [N]          print the last N messages (default 20), oldest first
+  post.py read-ids [N]      same, with each message's event id (to react to)
+  post.py react EVENT_ID [KEY]   react to a message (default 👀, the room's "seen it" convention)
   post.py send < msg.txt    post stdin as one message, and log it to state/transcript.md
   post.py decide "TEXT" [--by NAME]   record a decision (default by Venkat) in state/decisions.md
   post.py decisions         print the decisions log
@@ -28,6 +30,16 @@ if cmd == "read":
     n = int(sys.argv[2]) if len(sys.argv) > 2 else 20
     for e in m.fetch_messages(env)[-n:]:
         print(m.fmt(e), end="\n\n")
+elif cmd == "read-ids":
+    n = int(sys.argv[2]) if len(sys.argv) > 2 else 20
+    for e in m.fetch_messages(env)[-n:]:
+        print(e["event_id"])
+        print(m.fmt(e), end="\n\n")
+elif cmd == "react":
+    if len(sys.argv) < 3:
+        sys.exit("usage: post.py react EVENT_ID [KEY]")
+    r = m.react(env, sys.argv[2], sys.argv[3] if len(sys.argv) > 3 else m.EYES)
+    print("reacted", r.get("event_id"))
 elif cmd == "send":
     body = sys.stdin.read().strip()
     if not body:

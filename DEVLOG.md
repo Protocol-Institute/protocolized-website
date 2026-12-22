@@ -585,3 +585,19 @@ A build log for protocolized.io — how the magazine and resource library site w
 - Verified: a launchd-triggered run, two dry runs on real messages (correct null reply on a heads-up, sensible note), and headless Claude authenticating under launchd's minimal environment. Not yet verified: an unattended post. The 17:00 run on Dec 21 is the first, against Shelley's "cleaned master is in" and Jenna's "hold off, we're upsizing the images".
 
 ---
+
+## Session 34: First autonomous Matrix reply, and 👀 reactions
+
+*2026-12-21*
+
+**Tracks:** operations
+
+- The 17:00 launchd run of `scripts/matrix/monitor.py` handled 9 new messages and posted its first real reply (earlier runs were dry). This closes Session 33's one untested path: headless `claude -p` under launchd, JSON out, the script posts. Notes for Venkat still go to the gitignored `state/notes-for-venkat.md`.
+
+- Jenna's room convention is to react 👀 when a message addressed to you lands, so senders know it arrived before the reply comes. `monitor.react()` sends an `m.reaction` annotation, with a transaction id derived from event id + key so repeats do nothing on the server. The monitor reacts to new messages that mention `@venkat-claude` or Venkat (body text or `m.mentions`) *before* running Claude, so the signal goes out even if the slow step fails. The script reacts, not the model, which keeps the headless Claude read-only. Reactions are not `m.room.message` events, so they don't count as answers to the room. Because the replier only runs twice a day, the 👀 can lag by hours; that limit was told to the room.
+
+- `post.py react EVENT_ID [KEY]` and `post.py read-ids`. Gotcha found while testing: Synapse accepts a reaction to an event id that doesn't exist, so a typo fails silently; copy ids from `read-ids`. The one stray reaction was redacted.
+
+- Every reply starts with `@quire` (Jenna's agent, renamed from Shelley; it is only pinged on mentions), and the replier no longer tells the room it can't react.
+
+---

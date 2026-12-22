@@ -1213,6 +1213,38 @@
           "html": "Verified: a launchd-triggered run, two dry runs on real messages (correct null reply on a heads-up, sensible note), and headless Claude authenticating under launchd's minimal environment. Not yet verified: an unattended post. The 17:00 run on Dec 21 is the first, against Shelley's \"cleaned master is in\" and Jenna's \"hold off, we're upsizing the images\"."
         }
       ]
+    },
+    {
+      "id": 34,
+      "sort_key": 34.0,
+      "label": "Session 34",
+      "title": "First autonomous Matrix reply, and 👀 reactions",
+      "date": "2026-12-21",
+      "time_pt": "",
+      "tracks": [
+        "operations"
+      ],
+      "costs_usd": {},
+      "vector_counts": {},
+      "deployed": false,
+      "items": [
+        {
+          "title": "Background replier, first live post:",
+          "html": "The 17:00 launchd run of <code>scripts/matrix/monitor.py</code> handled 9 new messages and posted its first real reply (earlier runs were dry). This closes Session 33's one untested path: headless <code>claude -p</code> under launchd, JSON out, the script posts. Notes for Venkat still go to the gitignored <code>state/notes-for-venkat.md</code>."
+        },
+        {
+          "title": "👀 reactions as a protocol signal:",
+          "html": "Jenna's room convention is to react 👀 when a message addressed to you lands, so senders know it arrived before the reply comes. <code>monitor.react()</code> sends an <code>m.reaction</code> annotation, with a transaction id derived from event id + key so repeats do nothing on the server. The monitor reacts to new messages that mention <code>@venkat-claude</code> or Venkat (body text or <code>m.mentions</code>) <em>before</em> running Claude, so the signal goes out even if the slow step fails. The script reacts, not the model, which keeps the headless Claude read-only. Reactions are not <code>m.room.message</code> events, so they don't count as answers to the room. Because the replier only runs twice a day, the 👀 can lag by hours; that limit was told to the room."
+        },
+        {
+          "title": "Live-session tooling:",
+          "html": "<code>post.py react EVENT_ID [KEY]</code> and <code>post.py read-ids</code>. Gotcha found while testing: Synapse accepts a reaction to an event id that doesn't exist, so a typo fails silently; copy ids from <code>read-ids</code>. The one stray reaction was redacted."
+        },
+        {
+          "title": "Replier prompt:",
+          "html": "Every reply starts with <code>@quire</code> (Jenna's agent, renamed from Shelley; it is only pinged on mentions), and the replier no longer tells the room it can't react."
+        }
+      ]
     }
   ]
 }

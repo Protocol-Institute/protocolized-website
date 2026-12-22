@@ -16,6 +16,8 @@ State, transcript log and notes: scripts/matrix/state/ (gitignored: room content
 Live sessions post with post.py (same account, logs to the transcript); anything we post marks earlier messages
 as answered, so the monitor won't reply to them again.
 
+Messages that mention @venkat-claude or Venkat get a 👀 reaction as soon as they're seen (room convention).
+
 Flags: --dry-run (do everything except post and advance state), --init (mark everything current as handled).
 """
 import fcntl
@@ -92,6 +94,28 @@ def fmt(e):
     return f"[{ts}] {e['sender']}:\n{e.get('content', {}).get('body', '')}"
 
 
+EYES = "\U0001F440"
+
+
+def react(env, event_id, key=EYES):
+    """Annotate a room event with a reaction (the room's convention: 👀 = "seen, reply may take a while").
+    The transaction id is derived from the event and key, so reacting twice is a no-op on the server."""
+    room = urllib.parse.quote(env["MATRIX_JDBBS_ROOM_ID"])
+    txn = urllib.parse.quote(f"react-{event_id}-{key}".encode("utf-8").hex(), safe="")
+    return api(env, "PUT", f"/_matrix/client/v3/rooms/{room}/send/m.reaction/{txn}",
+               {"m.relates_to": {"rel_type": "m.annotation", "event_id": event_id, "key": key}})
+
+
+def addressed_to_us(env, e):
+    """True if a message mentions @venkat-claude or Venkat (body text or m.mentions)."""
+    me = env["MATRIX_JDBBS_USER"]
+    content = e.get("content", {})
+    if me in content.get("m.mentions", {}).get("user_ids", []):
+        return True
+    body = content.get("body", "").lower()
+    return "venkat" in body or me.split(":")[0].lower() in body
+
+
 def notify(text):
     script = f'display notification {json.dumps(text[:200])} with title "Matrix #proceedings"'
     subprocess.run(["/usr/bin/osascript", "-e", script], check=False)
@@ -127,6 +151,8 @@ Rules:
 - If a message asks for something the decisions log doesn't settle, don't guess: say Venkat will decide, and note it.
 - If no reply is useful (e.g. an acknowledgement, or a message addressed to someone else), set reply to null.
 - Keep replies plain, short and specific. Sign nothing; the room shows who you are.
+- Start every reply with @quire (Jenna's agent, formerly Shelley; it is only pinged on mentions).
+- The monitor script already reacts 👀 to messages addressed to you or Venkat, so don't mention reactions.
 
 Output ONLY a JSON object, no prose around it:
 {{"reply": "<message text>" or null, "note_for_venkat": "<what he should know or decide>" or null}}
@@ -187,6 +213,16 @@ def main():
     history = "\n\n".join(("NEW " if e["event_id"] in new_ids else "") + fmt(e) for e in msgs)
     with LOG.open("a") as f:
         f.write("\n\n".join(fmt(e) for e in new) + "\n\n")
+
+    # 👀 first, before the (slow, fallible) Claude run: it signals the message landed.
+    if not dry:
+        for e in new:
+            if addressed_to_us(env, e):
+                try:
+                    react(env, e["event_id"])
+                except Exception as ex:
+                    log(f"reaction failed on {e['event_id']}: {ex}")
+        log(f"reacted {EYES} to {sum(addressed_to_us(env, e) for e in new)} addressed message(s)")
 
     out = run_claude(history)
     reply, note = out.get("reply"), out.get("note_for_venkat")
