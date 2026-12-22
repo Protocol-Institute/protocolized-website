@@ -586,7 +586,7 @@ A build log for protocolized.io — how the magazine and resource library site w
 
 ---
 
-## Session 34: First autonomous Matrix reply, and 👀 reactions
+## Session 34: First autonomous Matrix reply, 👀 reactions, and the bylines/bios layout
 
 *2026-12-21*
 
@@ -599,5 +599,7 @@ A build log for protocolized.io — how the magazine and resource library site w
 - `post.py react EVENT_ID [KEY]` and `post.py read-ids`. Gotcha found while testing: Synapse accepts a reaction to an event id that doesn't exist, so a typo fails silently; copy ids from `read-ids`. The one stray reaction was redacted.
 
 - Every reply starts with `@quire` (Jenna's agent, renamed from Shelley; it is only pinged on mentions), and the replier no longer tells the room it can't react.
+
+- The volume is an essay collection: author names go right after each title, and bios stay at the end of each chapter as an ordinary *About the author* Heading 2. Venkat overruled the earlier suggestion of a single Contributors back-matter section. Bylines are *data*, not document text: the factory prints them on the chapter opener and in the Contents (PDF and EPUB) from a per-chapter authors list (JSON, one entry per Heading 1, matched by exact title). The Subtitle style is kept for real subtitles only. That makes titles a matching key: when a title changes in the master (Jenna's essay is now *Books Are OG Protocols*), the authors list has to change too. Jenna's side made the edit and re-uploads the master, so Venkat's session holds all edits until Quire says it's in. New chapters (Robert Peake's first) need a list entry.
 
 ---
